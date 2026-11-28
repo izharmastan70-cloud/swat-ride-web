@@ -32,12 +32,12 @@ export const HELP_ARTICLES: HelpArticle[] = [
       ps: 'د بېړنۍ SOS او باوري اړیکو سیسټم څنګه کار کوي؟',
     },
     summary: {
-      en: 'Learn how our verified emergency SOS button connects you to local responders and trusted family contacts.',
+      en: 'Learn how to check the SOS and Trusted Contacts options available in your current app version.',
       ur: 'جانیں کہ ہمارا SOS بٹن آپ کو کیسے فوری طور پر خاندان اور امدادی ٹیموں سے جوڑتا ہے۔',
       ps: 'وګورئ چې زموږ د SOS تڼۍ څنګه تاسو له کورنۍ او مرستندویه ټیمونو سره نښلوي.',
     },
     content: {
-      en: 'When you press the SOS button in the SWAT RIDE app during an active ride, your GPS coordinates and trip details are immediately shared with your pre-configured Trusted Contacts and our 24/7 Mingora Safety Command Desk. Note: SWAT RIDE strictly adheres to privacy laws and never activates cameras or microphones without explicit legal authority.',
+      en: 'If SOS or Trusted Contacts features are available in your current app version, follow the in-app setup and permission instructions. Check which contacts are selected and what information the feature says it will share. Availability depends on app version, device permissions, and network connection. SWAT RIDE is not an emergency-response service; if you are in immediate danger, contact local emergency services directly.',
       ur: 'جب آپ سفر کے دوران سوات رائیڈ ایپ میں SOS بٹن دباتے ہیں، تو آپ کا لائیو مقام اور سفر کی تفصیلات فوراً آپ کے منتخب کردہ قابل اعتماد رابطوں اور ہمارے مینگورہ سیفٹی ڈیسک کو ارسال کر دی جاتی ہیں۔ سوات رائیڈ پرائیویسی قوانین کی مکمل پابندی کرتا ہے۔',
       ps: 'کله چې تاسو د سفر پر مهال په سوات رایډ ایپ کې د SOS تڼۍ کیکاږئ، ستاسو ژوندی ځای او د سفر تفصیلات سمدستي ستاسو باوري اړیکو او زموږ د مینګورې امنیتي مرکز ته استول کیږي.',
     },
@@ -76,12 +76,12 @@ export const HELP_ARTICLES: HelpArticle[] = [
       ps: 'د زده کونکو د سفر لپاره د مجاز سرپرست ته د تحویلي قانون څه دی؟',
     },
     summary: {
-      en: 'We never release school children to unauthorized individuals. Read about our verified drop-off safety check.',
+      en: 'Learn what parents and providers should agree about pickup, authorised receiving persons, and handover arrangements before a student journey.',
       ur: 'ہم اسکول کے بچوں کو کبھی کسی غیر تصدیق شدہ شخص کے حوالے نہیں کرتے۔ ہمارے حفاظتی اصول پڑھیں۔',
       ps: 'موږ د ښوونځي ماشومان هیڅکله غیر تایید شوي شخص ته نه سپارو. زموږ د خوندیتوب اصول ولولئ.',
     },
     content: {
-      en: 'In our Student Ride package, parents upload photos and names of up to three authorized drop-off guardians. Upon reaching the home destination, the student driver verifies the guardian before completing the trip. If an authorized guardian is not present, the driver immediately contacts the parent and our safety desk.',
+      en: 'Student transport arrangements can differ by provider and service setup. Before the first trip, parents or guardians should agree in writing who may receive the child, how identity will be checked, what happens if the authorised person is unavailable, and how delays or changes will be communicated. Do not assume app-based alerts or identity checks are active unless the feature is clearly shown and confirmed.',
       ur: 'ہمارے اسٹوڈنٹ رائیڈ پیکیج میں والدین تین مجاز سرپرستوں کی تصاویر اور نام درج کر سکتے ہیں۔ گھر پہنچنے پر ڈرائیور سرپرست کی تصدیق کرنے کے بعد ہی بچے کو حوالے کرتا ہے۔',
       ps: 'زموږ د زده کونکو په کڅوړه کې، میندې او پلرونه د دریو مجاز سرپرستانو عکسونه او نومونه ثبتوي. کور ته په رسیدو سره، چلوونکی د سرپرست تصدیق کوي.',
     },
