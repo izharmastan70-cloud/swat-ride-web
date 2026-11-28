@@ -1,53 +1,9 @@
-'use client';
-
-import React, { useState } from 'react';
-import {
-  MessageSquare,
-  Send,
-  CheckCircle2,
-  ShieldCheck,
-  Phone,
-  Mail,
-  MapPin,
-  AlertTriangle,
-} from 'lucide-react';
+import { MessageSquare } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { Input } from '@/components/ui/Input';
 import { Textarea } from '@/components/ui/Textarea';
 import { Button } from '@/components/ui/Button';
 import { cn } from '@/lib/utils';
-
-type FeedbackType = 'complaint' | 'suggestion' | 'service_feedback' | 'technical_issue' | 'safety_issue';
-
-export default function ContactFeedbackPage() {
-  const [feedbackType, setFeedbackType] = useState<FeedbackType>('service_feedback');
-  const [name, setName] = useState('');
-  const [phoneOrEmail, setPhoneOrEmail] = useState('');
-  const [subject, setSubject] = useState('');
-  const [message, setMessage] = useState('');
-  const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
-  const [error, setError] = useState('');
-
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!name.trim() || !phoneOrEmail.trim() || !message.trim()) {
-      setError('Please fill out your name, contact details, and feedback message.');
-      return;
-    }
-    setError('');
-    setIsSubmitting(true);
-
-    // Simulate secure submission without exposing internal moderation/admin workflows
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSubmitted(true);
-      setName('');
-      setPhoneOrEmail('');
-      setSubject('');
-      setMessage('');
-    }, 900);
-  };
 
   return (
     <div className="relative py-12 sm:py-16">
