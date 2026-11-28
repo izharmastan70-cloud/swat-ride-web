@@ -106,7 +106,7 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-swat-400" />
-                  <span>24/7 Emergency SOS</span>
+                  <span>In-app Safety Options</span>
                 </div>
               </div>
             </div>
@@ -202,7 +202,7 @@ export default function HomePage() {
                 </span>
               </div>
               <div className="p-4 text-xs text-mountain-300 leading-relaxed">
-                Dedicated monthly school transit with fixed background-checked drivers and authorized guardian handovers.
+                Student transport information with guardian planning. Confirm the assigned provider, route, and handover arrangements before starting a service.
               </div>
             </div>
 
@@ -391,10 +391,10 @@ export default function HomePage() {
                   <span>SWAT RIDE Safety Center</span>
                 </span>
                 <h3 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-                  Your Safety & Privacy Are Never Compromised
+                  Safety and privacy matter on every journey
                 </h3>
                 <p className="text-base text-mountain-300 leading-relaxed">
-                  We believe real safety means verified local drivers, instant SOS emergency connectivity to our 24/7 Mingora desk, and Trusted Contacts trip sharing. We strictly respect KPK privacy laws and never claim or conduct secret device monitoring without proper legal authorization.
+                  Check the driver and vehicle details shown for your booking, review app permissions, and use trip-sharing or SOS tools only when they are available in your app version. These tools depend on device permissions and network connectivity; for an emergency, contact local emergency services directly.
                 </p>
                 <div className="pt-2 flex flex-wrap gap-4">
                   <Link
