@@ -26,12 +26,12 @@ export default function StudentRidePage() {
   const safetyPillars = [
     {
       title: 'Confirm your driver and vehicle details',
-      desc: 'Before a recurring plan begins, confirm the assigned provider, vehicle, route, schedule, and any planned substitutions directly with the service provider.'
+      desc: 'Before a recurring plan begins, confirm the assigned provider, vehicle, route, schedule, and any planned substitutions directly with the service provider.',
       icon: <UserCheck className="w-6 h-6 text-emerald-400" />,
     },
     {
       title: 'Agree on guardian handover arrangements',
-      desc: 'Parents or guardians should agree in advance who may receive the child, how identity will be checked, and how schedule changes will be communicated.'
+      desc: 'Parents or guardians should agree in advance who may receive the child, how identity will be checked, and how schedule changes will be communicated.',
       icon: <Lock className="w-6 h-6 text-emerald-400" />,
     },
     {
