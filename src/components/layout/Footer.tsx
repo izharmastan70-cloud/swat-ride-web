@@ -157,7 +157,7 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
               </Link>
               <span>•</span>
               <Link href="/terms" className="hover:text-white transition-colors">
-                Terms of Service
+                Terms & Conditions
               </Link>
               <span>•</span>
               <Link href="/sitemap.xml" className="hover:text-white transition-colors">
