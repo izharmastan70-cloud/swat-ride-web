@@ -74,7 +74,7 @@ export const Header: React.FC<HeaderProps> = ({
             </Link>
 
             {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
+            <nav className="hidden 2xl:flex max-w-[min(62vw,920px)] items-center gap-1 overflow-x-auto whitespace-nowrap [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
               {PRIMARY_NAV_ITEMS.map((item, index) => {
                 const labelText = translateText(item.label, locale);
                 const hasChildren = item.children && item.children.length > 0;
@@ -95,10 +95,10 @@ export const Header: React.FC<HeaderProps> = ({
                         onClick={() => setActiveMegaMenu(activeMegaMenu === item.href ? null : item.href)}
                         onKeyDown={(event) => { if (event.key === 'Escape') setActiveMegaMenu(null); }}
                         className={cn(
-                          'inline-flex items-center gap-1 px-3.5 py-2 text-sm font-semibold rounded-xl transition-colors',
+                          'swat-focus-ring inline-flex min-h-10 items-center gap-1 rounded-xl border px-2.5 py-2 text-xs font-bold transition-all duration-200',
                           isActive || activeMegaMenu === item.href
-                            ? 'text-swat-400 bg-white/10'
-                            : 'text-mountain-200 hover:text-white hover:bg-white/5'
+                            ? 'border-swat-400/40 bg-swat-500/15 text-swat-200 shadow-sm'
+                            : 'border-transparent bg-white/[0.035] text-mountain-200 hover:border-swat-500/30 hover:bg-swat-500/10 hover:text-white'
                         )}
                       >
                         <span>{labelText}</span>
@@ -142,10 +142,10 @@ export const Header: React.FC<HeaderProps> = ({
                     href={item.href}
                     aria-current={isActive ? 'page' : undefined}
                     className={cn(
-                      'px-3.5 py-2 text-sm font-semibold rounded-xl transition-colors',
+                      'swat-focus-ring inline-flex min-h-10 items-center rounded-xl border px-2.5 py-2 text-xs font-bold transition-all duration-200',
                       isActive
-                        ? 'text-swat-400 bg-white/10'
-                        : 'text-mountain-200 hover:text-white hover:bg-white/5'
+                        ? 'border-swat-400/40 bg-swat-500/15 text-swat-200 shadow-sm'
+                        : 'border-transparent bg-white/[0.035] text-mountain-200 hover:border-swat-500/30 hover:bg-swat-500/10 hover:text-white'
                     )}
                   >
                     {labelText}
@@ -155,7 +155,7 @@ export const Header: React.FC<HeaderProps> = ({
             </nav>
 
             {/* Right CTAs & Language Switcher */}
-            <div className="hidden lg:flex items-center gap-3">
+            <div className="hidden 2xl:flex items-center gap-3">
               <LanguageSwitcher currentLocale={locale} onLocaleChange={onLocaleChange} />
 
               <Link
@@ -168,12 +168,12 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
 
             {/* Mobile Hamburger Menu Trigger */}
-            <div className="flex items-center gap-2 lg:hidden">
+            <div className="flex items-center gap-2 2xl:hidden">
               <LanguageSwitcher currentLocale={locale} onLocaleChange={onLocaleChange} />
 
               <button
                 onClick={() => setIsMobileMenuOpen(true)}
-                className="p-2 text-mountain-200 hover:text-white bg-white/10 hover:bg-white/15 rounded-xl border border-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-swat-500"
+                className="swat-focus-ring inline-flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/10 text-mountain-200 transition-colors hover:bg-swat-500/15 hover:text-white"
                 aria-label="Open mobile menu"
               >
                 <Menu className="w-6 h-6" />
