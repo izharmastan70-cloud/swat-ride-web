@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { X, ChevronDown, ChevronUp, ShieldAlert, Download } from 'lucide-react';
 import { NavItem, Locale } from '@/types';
@@ -23,6 +23,15 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
   onLocaleChange,
 }) => {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
