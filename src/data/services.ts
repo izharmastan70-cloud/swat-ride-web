@@ -425,4 +425,76 @@ export const SWAT_SERVICES: ServiceItem[] = [
     secondaryCtaText: { en: 'Become a Tour Guide', ur: 'ٹور گائیڈ بنیں', ps: 'د سیاحت لارښود شئ' },
     secondaryCtaLink: '/tour-guide',
   },
+  {
+    id: 'city-to-city',
+    slug: 'city-to-city',
+    title: {
+      en: 'City-to-City Rides',
+      ur: 'شہر سے شہر رائیڈ',
+      ps: 'له ښاره تر ښاره سفر',
+    },
+    shortDescription: {
+      en: 'Plan a point-to-point journey between towns and destinations across Swat with an upfront route-based fare in the app.',
+      ur: 'ایپ میں راستہ منتخب کریں اور سوات کے شہروں اور مقامات کے درمیان سفر کا پیشگی کرایہ دیکھیں۔',
+      ps: 'په اپ کې لاره وټاکئ او د سوات د ښارونو او ځایونو ترمنځ د سفر اټکلي کرایه وګورئ.',
+    },
+    fullDescription: {
+      en: 'SWAT RIDE City-to-City is designed for longer point-to-point journeys across Swat. Enter your pickup and drop-off, review the route-based fare shown by the app, and request a suitable vehicle. Booking confirmation depends on an eligible driver being available.',
+      ur: 'سوات رائیڈ سٹی ٹو سٹی سوات کے مختلف شہروں اور مقامات کے درمیان طویل سفر کے لیے ہے۔ پک اپ اور منزل درج کریں، ایپ میں دکھایا گیا راستے کے مطابق کرایہ دیکھیں اور دستیاب مناسب گاڑی کی درخواست کریں۔ بکنگ کی تصدیق ڈرائیور کی دستیابی سے مشروط ہے۔',
+      ps: 'سوات رایډ ښار-تر-ښار د سوات د ښارونو او ځایونو ترمنځ د اوږدو سفرونو لپاره دی. د پورته کولو او ښکته کولو ځایونه دننه کړئ، د اپ له خوا ښودل شوې کرایه وګورئ او د مناسب موټر غوښتنه وکړئ. د بکینګ تایید د چلوونکي شتون پورې اړه لري.',
+    },
+    iconName: 'Route',
+    badge: {
+      en: 'Point-to-Point',
+      ur: 'براہِ راست سفر',
+      ps: 'مستقیم سفر',
+    },
+    themeColor: '#38BDF8',
+    features: [
+      {
+        en: 'Choose pickup and drop-off locations for your journey',
+        ur: 'اپنے سفر کے لیے پک اپ اور منزل منتخب کریں',
+        ps: 'د سفر لپاره د پورته کولو او ښکته کولو ځایونه وټاکئ',
+      },
+      {
+        en: 'Review the route-based fare shown in the app before requesting',
+        ur: 'درخواست سے پہلے ایپ میں راستے کے مطابق کرایہ دیکھیں',
+        ps: 'د غوښتنې مخکې په اپ کې د لارې له مخې کرایه وګورئ',
+      },
+      {
+        en: 'Select a suitable vehicle option when available',
+        ur: 'د دستیابی کے مطابق مناسب گاڑی منتخب کریں',
+        ps: 'د شتون په صورت کې مناسب موټر وټاکئ',
+      },
+      {
+        en: 'View booking status and trip details in the app',
+        ur: 'ایپ میں بکنگ کی صورتحال اور سفر کی تفصیلات دیکھیں',
+        ps: 'په اپ کې د بکینګ حالت او د سفر معلومات وګورئ',
+      },
+    ],
+    howItWorks: [
+      {
+        stepNumber: 1,
+        title: { en: 'Enter Both Locations', ur: 'دونوں مقامات درج کریں', ps: 'دواړه ځایونه دننه کړئ' },
+        description: { en: 'Choose your pickup point and destination in the app.', ur: 'ایپ میں پک اپ پوائنٹ اور منزل منتخب کریں۔', ps: 'په اپ کې د پورته کولو ځای او منزل وټاکئ.' },
+      },
+      {
+        stepNumber: 2,
+        title: { en: 'Review Route & Fare', ur: 'راستہ اور کرایہ دیکھیں', ps: 'لاره او کرایه وګورئ' },
+        description: { en: 'Check the route and the fare calculated for your selected journey.', ur: 'منتخب سفر کا راستہ اور ایپ میں دکھایا گیا کرایہ چیک کریں۔', ps: 'د ټاکل شوي سفر لاره او په اپ کې ښودل شوې کرایه وګورئ.' },
+      },
+      {
+        stepNumber: 3,
+        title: { en: 'Request Your Ride', ur: 'رائیڈ کی درخواست دیں', ps: 'د سفر غوښتنه وکړئ' },
+        description: { en: 'Choose an available vehicle option and follow the booking status in the app.', ur: 'د دستیاب گاڑی کا انتخاب کریں اور ایپ میں بکنگ کی صورتحال دیکھیں۔', ps: 'شته موټر وټاکئ او په اپ کې د بکینګ حالت تعقیب کړئ.' },
+      },
+    ],
+    ctaText: { en: 'Plan a City-to-City Ride', ur: 'شہر سے شہر رائیڈ بک کریں', ps: 'ښار-تر-ښار سفر پلان کړئ' },
+    ctaLink: '/download',
+    safetyNote: {
+      en: 'A request is not a confirmed booking until the app confirms a driver. Service and vehicle availability can vary by route and time.',
+      ur: 'جب تک ایپ ڈرائیور کی تصدیق نہ کرے، درخواست کو کنفرم بکنگ نہ سمجھیں۔ دستیابی راستے اور وقت کے مطابق بدل سکتی ہے۔',
+      ps: 'تر هغه چې اپ چلوونکی تایید نه کړي، غوښتنه تایید شوی بکینګ نه دی. شتون د لارې او وخت له مخې بدلېدای شي.',
+    },
+  },
 ];
