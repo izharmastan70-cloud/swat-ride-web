@@ -78,7 +78,7 @@ export default function AppDownloadPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-mountain-300 leading-relaxed max-w-2xl">
-              Experience transparent upfront fare estimates, background-checked local Swat drivers, hot food delivery, school transport, hotels, and 4x4 Kalam mountain tours in one lightweight application.
+              Explore ride, food, cargo, student transport, hotel, and tour information in one app. Service availability and supported features may vary by location and app version.
             </p>
 
             {/* Google Play CTA */}
@@ -178,15 +178,15 @@ export default function AppDownloadPage() {
             <CheckCircle2 className="w-6 h-6 text-swat-400" />
             <h3 className="text-lg font-bold text-white">Upfront Fares</h3>
             <p className="text-sm text-mountain-300 leading-relaxed">
-              Check exact estimated trip fares instantly before booking your Normal Ride or 4x4 Kalam tour.
+              Review fare estimates when they are shown in the booking flow. Tour prices, routes, vehicles, and provider arrangements require confirmation.
             </p>
           </div>
 
           <div className="p-6 rounded-2xl bg-mountain-900/80 border border-mountain-800 space-y-3">
             <ShieldCheck className="w-6 h-6 text-swat-400" />
-            <h3 className="text-lg font-bold text-white">Verified KPK Drivers</h3>
+            <h3 className="text-lg font-bold text-white">Partner Details & Availability</h3>
             <p className="text-sm text-mountain-300 leading-relaxed">
-              All drivers hold verified CNICs, valid driving licenses, and clean security backgrounds in Swat.
+              Check the driver approval status and vehicle details shown in the app before confirming. Driver availability can vary by service area and time.
             </p>
           </div>
 

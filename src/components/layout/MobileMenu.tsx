@@ -1,11 +1,10 @@
 'use client';
 
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
-import { X, ChevronDown, ChevronUp, PhoneCall, ShieldAlert, Download } from 'lucide-react';
+import { X, ChevronDown, ChevronUp, ShieldAlert, Download } from 'lucide-react';
 import { NavItem, Locale } from '@/types';
 import { translateText } from '@/i18n/dictionaries';
-import { cn } from '@/lib/utils';
 import { LanguageSwitcher } from './LanguageSwitcher';
 
 export interface MobileMenuProps {
@@ -25,101 +24,113 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
 }) => {
   const [expandedIndex, setExpandedIndex] = useState<number | null>(null);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, onClose]);
+
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-mountain-950/95 backdrop-blur-2xl text-white overflow-y-auto lg:hidden">
-      {/* Top Header Bar */}
-      <div className="flex items-center justify-between px-6 py-4 border-b border-mountain-800 bg-mountain-900/60">
-        <Link href="/" onClick={onClose} className="flex items-center gap-2">
-          <span className="text-xl font-extrabold tracking-tight bg-gradient-to-r from-swat-400 to-emerald-300 bg-clip-text text-transparent">
-            SWAT RIDE
-          </span>
-          <span className="px-2 py-0.5 text-[10px] font-bold uppercase rounded bg-swat-600/20 text-swat-300 border border-swat-500/30">
-            KPK
-          </span>
-        </Link>
-        <button
-          onClick={onClose}
-          className="p-2 text-mountain-300 hover:text-white bg-mountain-800/80 rounded-xl transition-colors focus:outline-none"
-          aria-label="Close mobile menu"
-        >
-          <X className="w-6 h-6" />
-        </button>
-      </div>
+    <div
+      className="fixed inset-0 z-[60] flex flex-col overflow-y-auto bg-mountain-950 text-white"
+      role="dialog"
+      aria-modal="true"
+      aria-label="SWAT RIDE site menu"
+    >
+      <div className="mx-auto flex min-h-full w-full max-w-3xl flex-1 flex-col border-x border-white/5 bg-mountain-950 shadow-2xl">
+        <div className="flex items-center justify-between border-b border-mountain-800 bg-mountain-900/70 px-4 py-4 sm:px-6">
+          <Link href="/" onClick={onClose} className="flex items-center gap-3">
+            <img src="/logo.jpg" alt="" className="h-9 w-9 rounded-xl border border-white/15 object-cover" />
+            <span className="flex flex-col">
+              <span className="text-lg font-black leading-tight tracking-tight text-white">SWAT RIDE</span>
+              <span className="text-[9px] font-bold uppercase tracking-[0.18em] text-swat-400">Swat · KPK · Pakistan</span>
+            </span>
+          </Link>
+          <button
+            type="button"
+            onClick={onClose}
+            className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-mountain-200 transition-colors hover:bg-white/10 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-swat-400"
+            aria-label="Close site menu"
+          >
+            <X className="h-5 w-5" />
+          </button>
+        </div>
 
-      {/* Language Switcher Bar */}
-      <div className="flex items-center justify-between px-6 py-3 border-b border-mountain-800/60 bg-mountain-900/30">
-        <span className="text-xs text-mountain-400 font-medium">Select Language</span>
-        <LanguageSwitcher currentLocale={locale} onLocaleChange={onLocaleChange} />
-      </div>
+        <div className="flex items-center justify-between border-b border-mountain-800/60 bg-mountain-900/30 px-4 py-3 sm:px-6">
+          <span className="text-xs font-medium text-mountain-400">Select language</span>
+          <LanguageSwitcher currentLocale={locale} onLocaleChange={onLocaleChange} />
+        </div>
 
-      {/* Navigation List */}
-      <div className="flex-1 px-6 py-4 space-y-2">
-        {navItems.map((item, index) => {
-          const itemLabel = translateText(item.label, locale);
-          const hasChildren = item.children && item.children.length > 0;
-          const isExpanded = expandedIndex === index;
+        <nav aria-label="All website pages" className="flex-1 space-y-1 px-4 py-4 sm:px-6">
+          {navItems.map((item, index) => {
+            const itemLabel = translateText(item.label, locale);
+            const hasChildren = Boolean(item.children?.length);
+            const isExpanded = expandedIndex === index;
 
-          return (
-            <div key={index} className="border-b border-mountain-800/40 pb-2">
-              <div className="flex items-center justify-between">
-                <Link
-                  href={item.href}
-                  onClick={onClose}
-                  className="block py-2.5 text-base font-semibold text-mountain-100 hover:text-swat-400 transition-colors"
-                >
-                  {itemLabel}
-                </Link>
-                {hasChildren && (
-                  <button
-                    onClick={() => setExpandedIndex(isExpanded ? null : index)}
-                    className="p-2 text-mountain-400 hover:text-white focus:outline-none"
-                    aria-label="Toggle sub-menu"
+            return (
+              <div key={index} className="border-b border-mountain-800/50 pb-1">
+                <div className="flex items-center gap-2">
+                  <Link
+                    href={item.href}
+                    onClick={onClose}
+                    className="min-h-11 flex-1 rounded-lg px-3 py-2.5 text-sm font-semibold text-mountain-100 transition-colors hover:bg-white/5 hover:text-swat-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-swat-400"
                   >
-                    {isExpanded ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
-                  </button>
+                    {itemLabel}
+                  </Link>
+                  {hasChildren && (
+                    <button
+                      type="button"
+                      onClick={() => setExpandedIndex(isExpanded ? null : index)}
+                      className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-mountain-400 transition-colors hover:bg-white/5 hover:text-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-swat-400"
+                      aria-label={isExpanded ? 'Collapse submenu' : 'Expand submenu'}
+                      aria-expanded={isExpanded}
+                    >
+                      {isExpanded ? <ChevronUp className="h-5 w-5" /> : <ChevronDown className="h-5 w-5" />}
+                    </button>
+                  )}
+                </div>
+                {hasChildren && isExpanded && (
+                  <div className="mb-2 ml-3 space-y-1 border-l-2 border-swat-500/40 pl-3">
+                    {item.children!.map((child, childIndex) => (
+                      <Link
+                        key={childIndex}
+                        href={child.href}
+                        onClick={onClose}
+                        className="block rounded-lg px-3 py-2 text-sm text-mountain-300 transition-colors hover:bg-white/5 hover:text-white"
+                      >
+                        {translateText(child.label, locale)}
+                      </Link>
+                    ))}
+                  </div>
                 )}
               </div>
+            );
+          })}
+        </nav>
 
-              {/* Sub-menu items for Partners */}
-              {hasChildren && isExpanded && (
-                <div className="pl-4 mt-1 mb-3 space-y-2 border-l-2 border-swat-500/40">
-                  {item.children!.map((child, cIdx) => (
-                    <Link
-                      key={cIdx}
-                      href={child.href}
-                      onClick={onClose}
-                      className="block py-1.5 text-sm text-mountain-300 hover:text-white transition-colors"
-                    >
-                      {translateText(child.label, locale)}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </div>
-          );
-        })}
-      </div>
-
-      {/* Emergency SOS & Download CTA Footer */}
-      <div className="p-6 border-t border-mountain-800 bg-mountain-900/80 space-y-3">
-        <Link
-          href="/safety"
-          onClick={onClose}
-          className="flex items-center justify-center gap-2 w-full py-3 px-4 rounded-xl bg-red-600/20 hover:bg-red-600/30 border border-red-500/40 text-red-300 font-semibold text-sm transition-colors"
-        >
-          <ShieldAlert className="w-4 h-4" />
-          <span>Safety & SOS Emergency Center</span>
-        </Link>
-        <Link
-          href="/download"
-          onClick={onClose}
-          className="flex items-center justify-center gap-2 w-full py-3.5 px-4 rounded-xl bg-swat-600 hover:bg-swat-500 text-white font-bold text-sm shadow-lg shadow-swat-600/30 transition-all"
-        >
-          <Download className="w-4 h-4" />
-          <span>Download Android App</span>
-        </Link>
+        <div className="space-y-3 border-t border-mountain-800 bg-mountain-900/70 p-4 sm:p-6">
+          <Link
+            href="/safety"
+            onClick={onClose}
+            className="flex min-h-11 items-center justify-center gap-2 rounded-xl border border-red-500/30 bg-red-600/10 px-4 py-3 text-sm font-semibold text-red-200 transition-colors hover:bg-red-600/20"
+          >
+            <ShieldAlert className="h-4 w-4" />
+            <span>Safety information</span>
+          </Link>
+          <Link
+            href="/download"
+            onClick={onClose}
+            className="flex min-h-11 items-center justify-center gap-2 rounded-xl bg-swat-600 px-4 py-3 text-sm font-bold text-white shadow-lg shadow-swat-600/20 transition-colors hover:bg-swat-500"
+          >
+            <Download className="h-4 w-4" />
+            <span>Download App</span>
+          </Link>
+        </div>
       </div>
     </div>
   );

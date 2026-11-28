@@ -35,3 +35,37 @@
     background: #334155;
   }
 }
+
+
+/* Compact service-card interaction: consistent on mouse, touch, and keyboard. */
+.swat-service-card {
+  transform: perspective(900px) translateZ(0);
+  transform-style: preserve-3d;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  transition:
+    transform 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}
+.swat-service-card:active {
+  transform: perspective(900px) translateY(0) scale(0.97);
+  background-color: rgba(16, 185, 129, 0.16);
+  border-color: rgba(110, 231, 183, 0.6);
+}
+@media (hover: hover) and (pointer: fine) {
+  .swat-service-card:hover {
+    transform: perspective(900px) translateY(-3px) rotateX(2deg) scale(1.01);
+    box-shadow: 0 12px 26px rgba(16, 185, 129, 0.14);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .swat-service-card {
+    transition: none;
+  }
+  .swat-service-card:hover,
+  .swat-service-card:active {
+    transform: none;
+  }
+}

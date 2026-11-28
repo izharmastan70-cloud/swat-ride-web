@@ -63,7 +63,7 @@ export const FOOTER_LINKS = {
     { label: { en: 'About SWAT RIDE', ur: 'سوات رائیڈ کا تعارف', ps: 'د سوات رایډ پیژندنه' }, href: '/about' },
     { label: { en: 'Careers in Mingora', ur: 'ملازمت کے مواقع', ps: 'د دندې فرصتونه' }, href: '/careers' },
     { label: { en: 'Privacy Policy', ur: 'پرائیویسی پالیسی', ps: 'د پرائیویسی پالیسي' }, href: '/privacy' },
-    { label: { en: 'Terms of Service', ur: 'شرائط و ضوابط', ps: 'شرایط او قوانین' }, href: '/terms' },
+    { label: { en: 'Terms & Conditions', ur: 'شرائط و ضوابط', ps: 'شرایط او قوانین' }, href: '/terms' },
     { label: { en: 'Refund Policy', ur: 'رقم کی واپسی کی پالیسی', ps: 'د پیسو بیرته ورکولو پالیسي' }, href: '/refund-policy' },
     { label: { en: 'Cancellation Policy', ur: 'کینسلیشن پالیسی', ps: 'د لغوه کولو پالیسي' }, href: '/cancellation-policy' },
     { label: { en: 'Community Guidelines', ur: 'کمیونٹی گائیڈلائنز', ps: 'د ټولنې لارښوونې' }, href: '/community-guidelines' },

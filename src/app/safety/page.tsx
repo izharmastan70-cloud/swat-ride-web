@@ -1,169 +1,102 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
 import {
   ShieldAlert,
   ShieldCheck,
-  UserCheck,
-  Radio,
-  Lock,
-  PhoneCall,
-  Bell,
-  CheckCircle2,
+  Users,
+  CarFront,
+  PackageCheck,
   AlertTriangle,
-  Download,
   ArrowRight,
-  FileText,
-  HelpCircle,
+  MapPin,
 } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { SectionHeader } from '@/components/ui/SectionHeader';
-import { CTASection } from '@/components/common/CTASection';
-import { cn } from '@/lib/utils';
+
+const safetyAreas = [
+  {
+    title: 'Check your driver and vehicle',
+    desc: 'Before starting a ride, compare the driver and vehicle details shown in your booking with the person and vehicle that arrive. Do not begin a trip if the details do not match.',
+    icon: <CarFront className="h-6 w-6 text-red-300" />,
+  },
+  {
+    title: 'Share trip details carefully',
+    desc: 'If trip sharing or trusted contacts are available in your app version, review the recipient and sharing settings before you start. Feature availability can depend on the app, device, and network.',
+    icon: <Users className="h-6 w-6 text-red-300" />,
+  },
+  {
+    title: 'Student pickup and handover',
+    desc: 'Parents and guardians should agree pickup, drop-off, and authorised handover arrangements directly with the transport provider before a student journey begins.',
+    icon: <ShieldCheck className="h-6 w-6 text-red-300" />,
+  },
+  {
+    title: 'Food and cargo orders',
+    desc: 'Check order details and delivery status in the app where available. Use any delivery verification step only when it is presented in your confirmed order.',
+    icon: <PackageCheck className="h-6 w-6 text-red-300" />,
+  },
+  {
+    title: 'Mountain and long-distance travel',
+    desc: 'Check weather, road conditions, vehicle suitability, daylight, and any local travel advisories before travelling to remote or high-altitude areas.',
+    icon: <MapPin className="h-6 w-6 text-red-300" />,
+  },
+  {
+    title: 'Protect your account',
+    desc: 'Never share your password, one-time code, wallet PIN, or payment credentials. Review app permissions and only enable device access needed for a feature you choose to use.',
+    icon: <AlertTriangle className="h-6 w-6 text-red-300" />,
+  },
+];
 
 export default function SafetyCenterPage() {
-  const safetyAreas = [
-    {
-      title: '1. Verified SOS Emergency Button',
-      desc: 'One-tap emergency SOS connection in the app that instantly transmits your GPS coordinates and trip details to your Trusted Contacts and our 24/7 Mingora Safety Command Desk.',
-      icon: <ShieldAlert className="w-6 h-6 text-red-400" />,
-    },
-    {
-      title: '2. Trusted Contacts & Trip Sharing',
-      desc: 'Pre-configure family members or friends in your app profile. Share a real-time live GPS web link so they can monitor your ride from pickup to destination.',
-      icon: <Radio className="w-6 h-6 text-red-400" />,
-    },
-    {
-      title: '3. Driver Background & CNIC Audits',
-      desc: 'Every driver across Swat must submit original CNIC, valid KPK driving license, vehicle documents, and police character verification prior to activation.',
-      icon: <UserCheck className="w-6 h-6 text-red-400" />,
-    },
-    {
-      title: '4. Student Ride Authorized Handover',
-      desc: 'In our school transport service, drivers only release children to authorized guardians registered with photo ID. No child is ever left unattended.',
-      icon: <Lock className="w-6 h-6 text-red-400" />,
-    },
-    {
-      title: '5. Food & Cargo Chain-of-Custody',
-      desc: 'Insulated thermal food bags keep meals hygienic, while cargo deliveries require digital OTP verification from the recipient at drop-off.',
-      icon: <CheckCircle2 className="w-6 h-6 text-red-400" />,
-    },
-    {
-      title: '6. 4x4 Mountain Tourism Safety',
-      desc: 'All 4x4 vehicles operating on high-altitude Kalam and Mahodand Lake routes undergo mechanical brake inspections and regional trail safety checks.',
-      icon: <AlertTriangle className="w-6 h-6 text-red-400" />,
-    },
-  ];
-
   return (
-    <div className="relative py-12 sm:py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <Breadcrumbs
-          items={[
-            { label: 'Safety & Support', href: '/safety' },
-            { label: 'SWAT RIDE Safety Center' },
-          ]}
-        />
+    <div className="relative py-10 sm:py-14">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <Breadcrumbs items={[{ label: 'Safety & Support', href: '/safety' }, { label: 'Safety Information' }]} />
 
-        {/* Hero Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-20">
-          <div className="lg:col-span-8 space-y-6">
-            <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-950/80 border border-red-500/40 text-xs font-semibold text-red-300">
-              <ShieldAlert className="w-4 h-4 text-red-400" />
-              <span>SWAT RIDE • Verified Safety & Privacy</span>
+        <div className="mb-12 grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-12">
+          <div className="space-y-5 lg:col-span-8">
+            <span className="inline-flex items-center gap-2 rounded-full border border-red-500/30 bg-red-950/50 px-3.5 py-1.5 text-xs font-semibold text-red-200">
+              <ShieldAlert className="h-4 w-4" /> SWAT RIDE · Safety information
             </span>
-
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-tight">
-              Safety Is Our Uncompromising{' '}
-              <span className="bg-gradient-to-r from-red-400 via-rose-300 to-amber-300 bg-clip-text text-transparent">
-                Obligation
-              </span>
+            <h1 className="text-3xl font-black leading-tight tracking-tight text-white sm:text-5xl">
+              Make every journey a more informed journey.
             </h1>
-
-            <p className="text-base sm:text-lg text-mountain-300 leading-relaxed max-w-3xl">
-              We build real safety through rigorous driver vetting, verified emergency SOS connectivity, and transparent family trip sharing. We never make impossible marketing promises or conduct secret device monitoring.
+            <p className="max-w-3xl text-sm leading-7 text-mountain-300 sm:text-base">
+              Review these practical checks before using a ride, delivery, student transport, hotel, or tour service. Available in-app safety tools may vary by app version, device, network, and service.
             </p>
-
-            {/* Crucial Privacy & Lawful Authority Notice */}
-            <div className="p-5 rounded-2xl bg-mountain-900 border-2 border-red-500/40 text-xs sm:text-sm text-red-200 space-y-2">
-              <div className="flex items-center gap-2 font-bold text-white uppercase tracking-wider">
-                <ShieldCheck className="w-5 h-5 text-red-400" />
-                <span>Verified Privacy Commitment</span>
-              </div>
-              <p className="leading-relaxed">
-                SWAT RIDE strictly obeys Khyber Pakhtunkhwa and Pakistani data privacy laws. We <strong className="text-white">DO NOT</strong> secretly activate any user’s camera, microphone, device storage, or background location without explicit legal authorization or direct user-granted permission.
-              </p>
-            </div>
-
-            <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
-              <Link
-                href="/download"
-                className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-red-600 hover:bg-red-500 text-white font-bold text-base shadow-lg shadow-red-600/30 transition-all w-full sm:w-auto"
-              >
-                <Download className="w-5 h-5" />
-                <span>Configure Safety in App</span>
-              </Link>
-              <Link
-                href="/help/videos"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-semibold text-base border border-white/15 transition-all w-full sm:w-auto"
-              >
-                <span>Watch SOS Video Tutorial</span>
-                <ArrowRight className="w-4 h-4" />
-              </Link>
+            <div className="rounded-2xl border border-red-500/30 bg-red-950/30 p-4 text-sm leading-6 text-red-100 sm:p-5">
+              <strong className="mb-1 block text-white">Emergency notice</strong>
+              SWAT RIDE is not an emergency-response service and does not operate a guaranteed 24/7 rescue desk. If you are in immediate danger or need urgent medical, police, or rescue assistance, contact local emergency services directly. Do not wait for an app response.
             </div>
           </div>
-
-          {/* Right Safety Emblem */}
-          <div className="lg:col-span-4 flex items-center justify-center">
-            <div className="p-8 rounded-3xl bg-gradient-to-br from-mountain-900 via-mountain-950 to-red-950/50 border border-red-500/30 shadow-glass-lg text-center space-y-4 w-full max-w-xs">
-              <div className="w-20 h-20 rounded-2xl bg-red-600/20 text-red-400 border border-red-500/30 flex items-center justify-center mx-auto shadow-glow-emerald">
-                <ShieldAlert className="w-10 h-10" />
+          <div className="lg:col-span-4">
+            <div className="rounded-3xl border border-red-500/20 bg-gradient-to-br from-mountain-900 to-red-950/30 p-7 text-center shadow-glass-lg">
+              <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl border border-red-500/30 bg-red-600/10 text-red-300">
+                <ShieldAlert className="h-8 w-8" />
               </div>
-              <h3 className="text-xl font-bold text-white">24/7 Command Desk</h3>
-              <p className="text-xs text-mountain-400">
-                Central Mingora Safety Office • Continuous trip monitoring and emergency responder coordination
-              </p>
+              <h2 className="mt-4 text-xl font-bold text-white">Safety starts with you</h2>
+              <p className="mt-2 text-sm leading-6 text-mountain-300">Confirm details, use available app tools carefully, and seek direct emergency help when needed.</p>
             </div>
           </div>
         </div>
 
-        {/* 6 Comprehensive Safety Pillars */}
-        <SectionHeader
-          badge="End-to-End Protocols"
-          title="How We Protect Passengers, Students & Drivers"
-          subtitle="Real safety requires proactive verification, transparent tracking, and clear operational discipline."
-        />
-
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-20">
-          {safetyAreas.map((area, idx) => (
-            <div
-              key={idx}
-              className="p-8 rounded-3xl bg-mountain-900/80 border border-mountain-800 hover:border-red-500/40 transition-all space-y-4"
-            >
-              <div className="w-12 h-12 rounded-xl bg-red-600/20 text-red-400 border border-red-500/30 flex items-center justify-center">
-                {area.icon}
-              </div>
-              <h3 className="text-xl font-bold text-white">{area.title}</h3>
-              <p className="text-sm text-mountain-300 leading-relaxed">{area.desc}</p>
-            </div>
+        <SectionHeader badge="Practical checks" title="Before and during your journey" subtitle="Simple steps for passengers, parents, drivers, and service partners." />
+        <div className="mb-12 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {safetyAreas.map((area) => (
+            <article key={area.title} className="rounded-2xl border border-mountain-800 bg-mountain-900/70 p-5 transition-all hover:-translate-y-0.5 hover:border-red-500/30">
+              <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-xl border border-red-500/20 bg-red-600/10">{area.icon}</div>
+              <h3 className="mb-2 text-base font-bold text-white">{area.title}</h3>
+              <p className="text-sm leading-6 text-mountain-300">{area.desc}</p>
+            </article>
           ))}
         </div>
 
-        {/* Safety Report / Contact Support CTA */}
-        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-r from-mountain-900 via-mountain-950 to-red-950/40 border border-red-500/30 shadow-glass-lg flex flex-col sm:flex-row items-center justify-between gap-8">
-          <div className="space-y-2 text-center sm:text-left">
-            <h3 className="text-2xl font-bold text-white">Have a Safety Concern or Report?</h3>
-            <p className="text-sm text-mountain-300 max-w-xl">
-              Our safety desk reviews all reports regarding driver conduct, route safety, or app security within 2 hours. Your identity is always kept strictly confidential.
-            </p>
+        <div className="flex flex-col items-start justify-between gap-5 rounded-3xl border border-white/10 bg-mountain-900/80 p-6 sm:flex-row sm:items-center sm:p-8">
+          <div>
+            <h2 className="text-xl font-bold text-white sm:text-2xl">Need help with a SWAT RIDE booking?</h2>
+            <p className="mt-2 max-w-2xl text-sm leading-6 text-mountain-300">Use in-app Help & Support where available. The website contact form is not currently connected to the support CRM and is not an emergency channel.</p>
           </div>
-          <Link
-            href="/contact"
-            className="inline-flex items-center gap-2 px-8 py-4 rounded-2xl bg-red-600 hover:bg-red-500 text-white font-bold text-sm shadow-lg shadow-red-600/30 transition-all shrink-0"
-          >
-            <span>Submit Safety Feedback</span>
-            <ArrowRight className="w-4 h-4" />
+          <Link href="/help" className="inline-flex min-h-11 shrink-0 items-center gap-2 rounded-xl bg-swat-600 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-swat-500">
+            Help Center <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
       </div>

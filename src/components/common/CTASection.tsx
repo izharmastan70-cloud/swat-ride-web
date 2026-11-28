@@ -16,8 +16,8 @@ export interface CTASectionProps {
 }
 
 export const CTASection: React.FC<CTASectionProps> = ({
-  title = 'Ready to Experience Swat’s Most Trusted Mobility Platform?',
-  subtitle = 'Download the SWAT RIDE app today for upfront fare estimates, verified local drivers, hot food delivery, and 4x4 Kalam mountain tours.',
+  title = 'Explore SWAT RIDE services across Swat',
+  subtitle = 'Discover local rides, deliveries, student transport, stays, and tourism information. Check the app for current service availability and booking details.',
   primaryCtaText = 'Download Android App',
   primaryCtaLink = '/download',
   secondaryCtaText = 'Explore Partner Roles',
@@ -35,7 +35,7 @@ export const CTASection: React.FC<CTASectionProps> = ({
         {/* Top trust badge */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-swat-300 mb-6 backdrop-blur-md">
           <ShieldCheck className="w-4 h-4 text-swat-400" />
-          <span>Verified Security • Transparent Upfront Fares • Swat, KPK</span>
+          <span>Local Services • Clear Booking Details • Swat, KPK</span>
         </div>
 
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight max-w-3xl mx-auto">

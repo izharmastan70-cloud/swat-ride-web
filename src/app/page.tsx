@@ -61,11 +61,11 @@ export default function HomePage() {
             <div className="lg:col-span-6 space-y-6 text-center lg:text-left z-10">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-swat-950/80 border border-swat-500/40 text-xs font-semibold text-swat-300 shadow-glass-sm">
                 <ShieldCheck className="w-4 h-4 text-swat-400" />
-                <span>Verified Local Swat Ecosystem • Transparent Upfront Fares</span>
+                <span>Local Services • Clear Booking Information</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1]">
-                Your Trusted Premium Mobility & Ecosystem in{' '}
+                Your Local Mobility & Services Platform in{' '}
                 <span className="bg-gradient-to-r from-swat-400 via-emerald-300 to-amber-300 bg-clip-text text-transparent">
                   Swat, KPK
                 </span>
@@ -102,11 +102,11 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-swat-400" />
-                  <span>Verified KPK Drivers</span>
+                  <span>Driver details before booking</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-swat-400" />
-                  <span>24/7 Emergency SOS</span>
+                  <span>In-app Safety Options</span>
                 </div>
               </div>
             </div>
@@ -134,7 +134,7 @@ export default function HomePage() {
               />
               <div>
                 <span className="px-2.5 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-swat-600/20 text-swat-300 border border-swat-500/30">
-                  Official Verified Emblem
+                  Official Brand Mark
                 </span>
                 <h3 className="text-2xl font-black text-white mt-1">SWAT RIDE</h3>
                 <p className="text-xs text-mountain-300 mt-0.5">
@@ -145,10 +145,10 @@ export default function HomePage() {
 
             <div className="text-center lg:text-right max-w-lg">
               <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-                Terrain-Matched Swat Vehicle Fleet
+                Vehicle Options for Swat Routes
               </h3>
               <p className="text-sm text-mountain-300 mt-2">
-                Every vehicle in our Swat network is inspected for mountain safety, braking performance, and passenger comfort across Mingora, Kalam, and Malam Jabba.
+                Vehicle images show example categories only. Actual partner vehicles, condition, and route suitability must be confirmed for each booking.
               </p>
             </div>
           </div>
@@ -202,7 +202,7 @@ export default function HomePage() {
                 </span>
               </div>
               <div className="p-4 text-xs text-mountain-300 leading-relaxed">
-                Dedicated monthly school transit with fixed background-checked drivers and authorized guardian handovers.
+                Student transport information with guardian planning. Confirm the assigned provider, route, and handover arrangements before starting a service.
               </div>
             </div>
 
@@ -232,7 +232,7 @@ export default function HomePage() {
       <section id="services" className="relative py-16 sm:py-24 bg-mountain-900/40 border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="The 6 Core Pillars"
+            badge="Core Services"
             title="Explore the SWAT RIDE Mobility & Service Ecosystem"
             subtitle="Engineered specifically for the terrain, valleys, and daily life of Swat District. Select any service to explore transparent features and step-by-step guidance."
           />
@@ -253,7 +253,7 @@ export default function HomePage() {
           <SectionHeader
             badge="Simple • Transparent • Reliable"
             title="How SWAT RIDE Works in 3 Easy Steps"
-            subtitle="From upfront fare estimates in Mingora to mountain 4x4 Jeep confirmations in Kalam, booking is seamless."
+            subtitle="Choose a service, review the details shown in the app, and request a booking when the service is available for your route."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
@@ -270,11 +270,11 @@ export default function HomePage() {
                   Select Service & Set Destination
                 </h3>
                 <p className="text-sm text-mountain-300 leading-relaxed">
-                  Choose between Normal Ride, Food Delivery, Cargo, Student Ride, Hotels, or Tours. Enter your Swat location to view instant upfront fare estimates before confirming.
+                  Choose a service and enter your details. The app shows relevant estimates and availability when supported for your selected service and route.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-mountain-800/60 text-xs font-semibold text-swat-400">
-                Transparent Pricing Guarantee
+                Review the details before requesting
               </div>
             </div>
 
@@ -288,14 +288,14 @@ export default function HomePage() {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-2">
-                  Match with a Verified Local Partner
+                  Check Available Service Partners
                 </h3>
                 <p className="text-sm text-mountain-300 leading-relaxed">
-                  Our system connects you with background-checked local drivers, thermal-bag food riders, or certified 4x4 mountain tour guides in seconds.
+                  Review the partner, vehicle, restaurant, or provider details shown for your selected service. Confirmation depends on availability and the conditions displayed in the app.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-mountain-800/60 text-xs font-semibold text-amber-400">
-                CNIC & License Verified
+                Check partner details in app
               </div>
             </div>
 
@@ -309,14 +309,14 @@ export default function HomePage() {
               </div>
               <div>
                 <h3 className="text-xl font-bold text-white mb-2">
-                  Track in Real-Time & Arrive Safely
+                  Follow Your Booking Status
                 </h3>
                 <p className="text-sm text-mountain-300 leading-relaxed">
-                  Monitor GPS tracking on the map, share your trip status with family, and pay conveniently via cash on delivery or SWAT RIDE wallet.
+                  Follow the booking status and use any tracking, sharing, or payment options shown in your app. Availability can vary by service and app version.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-mountain-800/60 text-xs font-semibold text-sky-400">
-                24/7 SOS Support Included
+                In-app options vary by service
               </div>
             </div>
           </div>
@@ -330,8 +330,8 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="Why Swat Choose Us"
-            title="Built by Swat, for Swat, with Zero Hidden Surprises"
-            subtitle="We don’t rely on fake marketing claims or inflated statistics. We build genuine trust through rigorous safety, transparent pricing, and regional dedication."
+            title="Designed around Swat’s local needs"
+            subtitle="We focus on clear service information, practical booking details, and a local-first rollout across Swat."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -341,7 +341,7 @@ export default function HomePage() {
               </div>
               <h4 className="text-lg font-bold text-white">Upfront Fare Estimates</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Know your estimated ride fare before you book. No bargaining hassles in Mingora or surprise surcharges on mountain roads.
+                Review the fare estimate and any conditions shown in the app before submitting a request. The final amount depends on the route and booking details.
               </p>
             </div>
 
@@ -349,9 +349,9 @@ export default function HomePage() {
               <div className="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center">
                 <ShieldCheck className="w-5 h-5" />
               </div>
-              <h4 className="text-lg font-bold text-white">Verified KPK Drivers</h4>
+              <h4 className="text-lg font-bold text-white">Partner & Vehicle Details</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Every driver undergoes strict background checks, CNIC verification, and vehicle safety audits at our Mingora regional office.
+                Review the driver and vehicle information shown in your booking before starting a trip. Partner approval and availability are displayed where supported.
               </p>
             </div>
 
@@ -359,9 +359,9 @@ export default function HomePage() {
               <div className="w-10 h-10 rounded-xl bg-red-600/20 text-red-400 border border-red-500/30 flex items-center justify-center">
                 <ShieldAlert className="w-5 h-5" />
               </div>
-              <h4 className="text-lg font-bold text-white">24/7 SOS & Privacy</h4>
+              <h4 className="text-lg font-bold text-white">Safety & Privacy Options</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Dedicated emergency SOS button and Trusted Contacts trip sharing. We never conduct secret mic/camera monitoring without lawful authority.
+                Use any safety or trip-sharing tools shown in your current app version. Features depend on permissions and connectivity; contact local emergency services directly in an emergency.
               </p>
             </div>
 
@@ -371,7 +371,7 @@ export default function HomePage() {
               </div>
               <h4 className="text-lg font-bold text-white">4x4 Mountain Fleet</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Specialized 4x4 Jeeps and Prados equipped for Kalam, Ushu Forest, and Mahodand Lake with certified multilingual tour guides.
+                Explore vehicle and guide options for selected mountain routes. Confirm vehicle suitability, guide availability, road access, and weather before travelling.
               </p>
             </div>
           </div>
@@ -391,10 +391,10 @@ export default function HomePage() {
                   <span>SWAT RIDE Safety Center</span>
                 </span>
                 <h3 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-                  Your Safety & Privacy Are Never Compromised
+                  Safety and privacy matter on every journey
                 </h3>
                 <p className="text-base text-mountain-300 leading-relaxed">
-                  We believe real safety means verified local drivers, instant SOS emergency connectivity to our 24/7 Mingora desk, and Trusted Contacts trip sharing. We strictly respect KPK privacy laws and never claim or conduct secret device monitoring without proper legal authorization.
+                  Check the driver and vehicle details shown for your booking, review app permissions, and use trip-sharing or SOS tools only when they are available in your app version. These tools depend on device permissions and network connectivity; for an emergency, contact local emergency services directly.
                 </p>
                 <div className="pt-2 flex flex-wrap gap-4">
                   <Link
@@ -420,7 +420,7 @@ export default function HomePage() {
                   </div>
                   <h4 className="text-lg font-bold text-white">SOS Emergency</h4>
                   <p className="text-xs text-mountain-400">
-                    One-tap live GPS alert to family & Mingora Safety Command Desk
+                    Check current in-app safety options; not an emergency dispatch service
                   </p>
                 </div>
               </div>
@@ -657,7 +657,7 @@ export default function HomePage() {
           <SectionHeader
             badge="Travel & Safety Guides"
             title="Latest from the SWAT RIDE Knowledge Desk"
-            subtitle="Explore human-authored, verified articles covering Kalam road routes, school transport safety standards, and Swat culinary highlights."
+            subtitle="Explore guides and information about Kalam road routes, student transport planning, and Swat food and travel."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -717,7 +717,7 @@ export default function HomePage() {
           <SectionHeader
             badge="Common Questions"
             title="Frequently Asked Questions"
-            subtitle="Get instant answers regarding upfront fare estimates, driver document verification, emergency SOS protocols, and 4x4 Kalam tours."
+            subtitle="Find information about fare estimates, partner details, available app safety options, and travel planning in Swat."
           />
 
           <div className="space-y-4">
