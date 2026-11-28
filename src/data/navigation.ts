@@ -3,6 +3,7 @@ import { NavItem } from '@/types';
 export const PRIMARY_NAV_ITEMS: NavItem[] = [
   { label: { en: 'Home', ur: 'ہوم', ps: 'کور' }, href: '/' },
   { label: { en: 'Ride', ur: 'رائیڈ', ps: 'سفر' }, href: '/ride' },
+  { label: { en: 'City-to-City', ur: 'شہر سے شہر', ps: 'ښار-تر-ښار' }, href: '/city-to-city', isNew: true },
   { label: { en: 'Food', ur: 'فوڈ', ps: 'خواړه' }, href: '/food' },
   { label: { en: 'Cargo', ur: 'کارگو', ps: 'کارګو' }, href: '/cargo' },
   { label: { en: 'Student Ride', ur: 'اسٹوڈنٹ رائیڈ', ps: 'د زده کونکو سفر' }, href: '/student-ride' },
@@ -32,6 +33,7 @@ export const PRIMARY_NAV_ITEMS: NavItem[] = [
 export const FOOTER_LINKS = {
   services: [
     { label: { en: 'Normal Ride', ur: 'نارمل رائیڈ', ps: 'عادي سفر' }, href: '/ride' },
+    { label: { en: 'City-to-City', ur: 'شہر سے شہر', ps: 'ښار-تر-ښار' }, href: '/city-to-city' },
     { label: { en: 'Food Delivery', ur: 'فوڈ ڈیلیوری', ps: 'خواړه رسول' }, href: '/food' },
     { label: { en: 'Cargo & Logistics', ur: 'کارگو اور لاجسٹکس', ps: 'کارګو او لوژستیک' }, href: '/cargo' },
     { label: { en: 'Student Ride', ur: 'اسٹوڈنٹ رائیڈ', ps: 'د زده کونکو سفر' }, href: '/student-ride' },
