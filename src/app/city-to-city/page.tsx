@@ -38,11 +38,11 @@ export default function CityToCityPage() {
         <Breadcrumbs items={[{ label: 'Services', href: '/#services' }, { label: 'City-to-City' }]} />
         <section className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center py-8 sm:py-14">
           <div className="lg:col-span-7 space-y-6">
-            <span className="inline-flex items-center gap-2 rounded-full border border-sky-400/30 bg-sky-950/50 px-3 py-1.5 text-xs font-semibold text-sky-200">
+            <span className="inline-flex items-center gap-2 rounded-full border border-swat-400/30 bg-swat-950/50 px-3 py-1.5 text-xs font-semibold text-swat-200">
               <Route className="h-4 w-4" /> SWAT RIDE • CITY-TO-CITY
             </span>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight text-white">
-              Your journey across Swat, <span className="bg-gradient-to-r from-sky-300 to-emerald-300 bg-clip-text text-transparent">one route at a time.</span>
+              Your journey across Swat, <span className="bg-gradient-to-r from-swat-300 to-swat-200 bg-clip-text text-transparent">one route at a time.</span>
             </h1>
             <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-mountain-300">
               Plan a direct trip between towns and destinations in Swat. Enter your pickup and drop-off in the SWAT RIDE app, review the route-based fare, and request a suitable vehicle.
@@ -60,17 +60,17 @@ export default function CityToCityPage() {
             </p>
           </div>
           <div className="lg:col-span-5">
-            <div className="relative overflow-hidden rounded-3xl border border-sky-400/20 bg-gradient-to-br from-sky-950 via-mountain-900 to-mountain-950 p-7 sm:p-9 shadow-glass-lg">
-              <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-sky-400/10 blur-3xl" />
+            <div className="relative overflow-hidden rounded-3xl border border-swat-400/20 bg-gradient-to-br from-swat-950 via-mountain-900 to-mountain-950 p-7 sm:p-9 shadow-glass-lg">
+              <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-swat-400/10 blur-3xl" />
               <div className="relative space-y-5">
                 <div className="flex items-center justify-between">
-                  <span className="text-xs font-bold uppercase tracking-widest text-sky-200">Trip planner</span>
-                  <Route className="h-6 w-6 text-sky-300" />
+                  <span className="text-xs font-bold uppercase tracking-widest text-swat-200">Trip planner</span>
+                  <Route className="h-6 w-6 text-swat-300" />
                 </div>
                 <div className="rounded-2xl border border-white/10 bg-mountain-950/70 p-4">
                   <div className="flex items-center gap-3"><span className="h-3 w-3 rounded-full bg-emerald-400" /><div><p className="text-[11px] uppercase tracking-wide text-mountain-400">Pickup</p><p className="font-semibold text-white">Your chosen starting point</p></div></div>
-                  <div className="ml-1.5 my-3 h-8 border-l border-dashed border-sky-400/60" />
-                  <div className="flex items-center gap-3"><span className="h-3 w-3 rounded-full bg-sky-400" /><div><p className="text-[11px] uppercase tracking-wide text-mountain-400">Drop-off</p><p className="font-semibold text-white">Your chosen destination</p></div></div>
+                  <div className="ml-1.5 my-3 h-8 border-l border-dashed border-swat-400/60" />
+                  <div className="flex items-center gap-3"><span className="h-3 w-3 rounded-full bg-swat-400" /><div><p className="text-[11px] uppercase tracking-wide text-mountain-400">Drop-off</p><p className="font-semibold text-white">Your chosen destination</p></div></div>
                 </div>
                 <div className="grid grid-cols-2 gap-3">
                   <div className="rounded-xl border border-white/10 bg-white/5 p-3"><p className="text-xs text-mountain-400">Route</p><p className="mt-1 text-sm font-bold text-white">Point-to-point</p></div>
@@ -88,7 +88,7 @@ export default function CityToCityPage() {
             {steps.map((step) => {
               const Icon = step.icon;
               return <article key={step.number} className="rounded-2xl border border-mountain-800 bg-mountain-900/70 p-6 space-y-4">
-                <div className="flex items-center justify-between"><span className="font-mono text-sm font-bold text-sky-300">STEP {step.number}</span><span className="flex h-10 w-10 items-center justify-center rounded-xl border border-mountain-700 bg-mountain-950"><Icon className="h-5 w-5 text-sky-300" /></span></div>
+                <div className="flex items-center justify-between"><span className="font-mono text-sm font-bold text-swat-300">STEP {step.number}</span><span className="flex h-10 w-10 items-center justify-center rounded-xl border border-mountain-700 bg-mountain-950"><Icon className="h-5 w-5 text-swat-300" /></span></div>
                 <h2 className="text-lg font-bold text-white">{step.title}</h2><p className="text-sm leading-relaxed text-mountain-300">{step.detail}</p>
               </article>;
             })}
@@ -100,7 +100,7 @@ export default function CityToCityPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
             {highlights.map((item) => {
               const Icon = item.icon;
-              return <article key={item.title} className="rounded-2xl border border-mountain-800 bg-mountain-900/60 p-5"><Icon className="h-6 w-6 text-sky-300" /><h3 className="mt-4 font-bold text-white">{item.title}</h3><p className="mt-2 text-sm leading-relaxed text-mountain-300">{item.detail}</p></article>;
+              return <article key={item.title} className="rounded-2xl border border-mountain-800 bg-mountain-900/60 p-5"><Icon className="h-6 w-6 text-swat-300" /><h3 className="mt-4 font-bold text-white">{item.title}</h3><p className="mt-2 text-sm leading-relaxed text-mountain-300">{item.detail}</p></article>;
             })}
           </div>
         </section>
