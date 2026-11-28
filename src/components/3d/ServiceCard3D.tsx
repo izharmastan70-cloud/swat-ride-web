@@ -88,10 +88,10 @@ export const ServiceCard3D: React.FC<ServiceCard3DProps> = ({
             : 'rotateX(0deg) rotateY(0deg) translateZ(0px)',
           transition: isHovered ? 'none' : 'all 0.5s cubic-bezier(0.2, 0.8, 0.2, 1)',
         }}
-        className="relative flex flex-col justify-between h-full rounded-2xl bg-gradient-to-br from-mountain-900/90 to-mountain-950/90 border border-mountain-800/80 hover:border-swat-500/50 shadow-glass-md hover:shadow-glow-emerald transition-all duration-500 overflow-hidden"
+        className="relative flex h-full flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-mountain-800/95 via-mountain-900 to-mountain-950 shadow-[0_18px_55px_rgba(0,0,0,0.28)] transition-all duration-300 hover:-translate-y-1 hover:border-swat-400/50 hover:shadow-[0_24px_70px_rgba(16,185,129,0.16)]"
       >
         {/* Top Vehicle / Service Image Banner */}
-        <div className="relative h-44 bg-mountain-800 overflow-hidden">
+        <div className="relative h-48 overflow-hidden bg-mountain-800 sm:h-52">
           <img
             src={serviceImage}
             alt={titleText}
@@ -116,19 +116,19 @@ export const ServiceCard3D: React.FC<ServiceCard3DProps> = ({
           </div>
         </div>
 
-        <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+        <div className="flex flex-1 flex-col justify-between p-5 sm:p-6">
           <div>
             {/* Title & Description */}
-            <h3 className="text-xl sm:text-2xl font-bold text-white tracking-tight mb-3 group-hover:text-swat-300 transition-colors">
+            <h3 className="mb-3 text-xl font-extrabold tracking-tight text-white transition-colors group-hover:text-swat-300 sm:text-2xl">
               {titleText}
             </h3>
-            <p className="text-sm sm:text-base text-mountain-300 leading-relaxed mb-6">
+            <p className="mb-6 text-sm leading-6 text-mountain-300 sm:text-[0.95rem]">
               {descText}
             </p>
           </div>
 
           {/* Bottom CTA Links */}
-          <div className="flex items-center justify-between pt-4 border-t border-mountain-800/80 mt-auto">
+          <div className="mt-auto flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-4">
             <Link
               href={`/${service.slug}`}
               className="inline-flex items-center text-sm font-semibold text-swat-400 hover:text-swat-300 transition-colors group/link"
