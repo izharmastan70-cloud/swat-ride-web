@@ -26,7 +26,7 @@ export const Button: React.FC<ButtonProps> = ({
   ...props
 }) => {
   const baseStyles =
-    'inline-flex items-center justify-center font-medium rounded-xl transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-swat-400 focus:ring-offset-2 focus:ring-offset-mountain-900 disabled:opacity-50 disabled:pointer-events-none select-none';
+    'swat-focus-ring inline-flex min-h-11 items-center justify-center rounded-xl font-semibold tracking-[0.01em] transition-all duration-200 ease-out disabled:pointer-events-none disabled:opacity-50 select-none active:scale-[0.98]';
 
   const sizeStyles = {
     sm: 'text-xs px-3 py-1.5 gap-1.5',
@@ -36,11 +36,11 @@ export const Button: React.FC<ButtonProps> = ({
 
   const variantStyles = {
     primary:
-      'bg-swat-600 hover:bg-swat-500 text-white shadow-lg shadow-swat-600/30 hover:shadow-swat-500/50 hover:-translate-y-0.5 active:translate-y-0',
+      'bg-gradient-to-r from-swat-600 to-swat-500 text-white shadow-lg shadow-swat-600/25 hover:from-swat-500 hover:to-swat-400 hover:shadow-glow-emerald hover:-translate-y-0.5',
     secondary:
-      'bg-mountain-800 hover:bg-mountain-700 text-mountain-100 border border-mountain-700 hover:border-mountain-600 hover:-translate-y-0.5 active:translate-y-0',
+      'bg-mountain-800 text-mountain-100 border border-white/10 hover:bg-mountain-700 hover:border-swat-500/40 hover:-translate-y-0.5',
     outline:
-      'border-2 border-swat-500/70 hover:border-swat-400 text-swat-400 hover:bg-swat-950/40 hover:-translate-y-0.5 active:translate-y-0',
+      'border border-swat-400/60 text-swat-300 hover:border-swat-300 hover:bg-swat-500/10 hover:-translate-y-0.5',
     glass:
       'bg-white/10 hover:bg-white/15 text-white border border-white/15 backdrop-blur-md shadow-glass-sm hover:shadow-glass-md hover:-translate-y-0.5 active:translate-y-0',
     danger:
