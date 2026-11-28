@@ -54,7 +54,7 @@ export default function RideServicePage() {
     {
       step: '04',
       title: 'Live Tracking & Trip Sharing',
-      desc: 'Watch your vehicle approach in real-time and share a live tracking link with trusted family contacts.',
+      desc: 'If live tracking or trip sharing is available in your app, review the status and sharing settings shown for your booking.',
       icon: <Radio className="w-5 h-5 text-swat-400" />,
     },
     {
