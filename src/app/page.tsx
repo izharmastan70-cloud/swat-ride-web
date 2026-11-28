@@ -253,7 +253,7 @@ export default function HomePage() {
           <SectionHeader
             badge="Simple • Transparent • Reliable"
             title="How SWAT RIDE Works in 3 Easy Steps"
-            subtitle="From upfront fare estimates in Mingora to mountain 4x4 Jeep confirmations in Kalam, booking is seamless."
+            subtitle="Choose a service, review the details shown in the app, and request a booking when the service is available for your route."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 relative">
@@ -330,8 +330,8 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             badge="Why Swat Choose Us"
-            title="Built by Swat, for Swat, with Zero Hidden Surprises"
-            subtitle="We don’t rely on fake marketing claims or inflated statistics. We build genuine trust through rigorous safety, transparent pricing, and regional dedication."
+            title="Designed around Swat’s local needs"
+            subtitle="We focus on clear service information, practical booking details, and a local-first rollout across Swat."
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -341,7 +341,7 @@ export default function HomePage() {
               </div>
               <h4 className="text-lg font-bold text-white">Upfront Fare Estimates</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Know your estimated ride fare before you book. No bargaining hassles in Mingora or surprise surcharges on mountain roads.
+                Review the fare estimate and any conditions shown in the app before submitting a request. The final amount depends on the route and booking details.
               </p>
             </div>
 
