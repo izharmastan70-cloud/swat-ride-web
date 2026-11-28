@@ -49,7 +49,7 @@ export default function AboutPage() {
         <div className="mb-14 rounded-3xl border border-swat-500/20 bg-gradient-to-r from-mountain-900 via-mountain-950 to-swat-950/40 p-7 text-center shadow-glass-lg sm:mb-16 sm:p-10">
           <h2 className="text-2xl font-extrabold text-white sm:text-3xl">A platform growing with Swat</h2>
           <p className="mx-auto mt-3 max-w-2xl text-sm leading-7 text-mountain-300">Services, partner coverage, and operating procedures are being introduced in stages. Please check the app or the relevant booking page for current availability and confirmed details.</p>
-          <Link href="/contact" className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-swat-600 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-swat-500">Contact information <ArrowRight className="h-4 w-4" /></Link>
+          <Link href="/help" className="mt-6 inline-flex min-h-11 items-center gap-2 rounded-xl bg-swat-600 px-5 py-3 text-sm font-bold text-white transition-colors hover:bg-swat-500">Visit Help Center <ArrowRight className="h-4 w-4" /></Link>
         </div>
 
         <CTASection />
