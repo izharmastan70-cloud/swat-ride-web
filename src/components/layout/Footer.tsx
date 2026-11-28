@@ -2,7 +2,7 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { Car, ShieldAlert, Heart, ArrowUpRight, Phone, Mail, MapPin } from 'lucide-react';
+import { ShieldAlert, ArrowUpRight, Mail } from 'lucide-react';
 import { FOOTER_LINKS } from '@/data/navigation';
 import { Locale } from '@/types';
 import { translateText } from '@/i18n/dictionaries';
@@ -27,10 +27,10 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
               </span>
               <div>
                 <p className="text-xs font-bold text-white uppercase tracking-wider">
-                  24/7 Verified Emergency SOS & Safety Monitoring
+                  Safety Information & Emergency Help
                 </p>
                 <p className="text-[11px] text-mountain-400">
-                  Strictly adheres to KPK privacy laws • No unverified device monitoring
+                  Learn about in-app safety features and responsible emergency use.
                 </p>
               </div>
             </div>
@@ -39,7 +39,7 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
               href="/safety"
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-red-600/20 hover:bg-red-600/40 text-red-300 border border-red-500/40 text-xs font-semibold transition-colors"
             >
-              <span>Safety Command Center</span>
+              <span>Safety & Help</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
             </Link>
           </div>
@@ -63,23 +63,15 @@ export const Footer: React.FC<FooterProps> = ({ locale = 'en' }) => {
             </Link>
 
             <p className="text-sm text-mountain-400 leading-relaxed max-w-sm">
-              Your Trusted Premium Mobility & Ecosystem in Swat, Khyber Pakhtunkhwa, Pakistan. Connecting Mingora, Saidu Sharif, Bahrain, Kalam, and Malam Jabba with upfront fare estimates and verified local drivers.
+              SWAT RIDE is building a connected mobility and local services platform for Swat, Khyber Pakhtunkhwa. Explore available services, partner information, and app updates here.
             </p>
 
             <div className="pt-2 space-y-2 text-xs text-mountain-400">
-              <div className="flex items-center gap-2">
-                <MapPin className="w-4 h-4 text-swat-400 shrink-0" />
-                <span>Headquarters: Central Mingora, Swat, KPK, Pakistan</span>
-              </div>
-              <div className="flex items-center gap-2">
+                            <div className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-swat-400 shrink-0" />
-                <span>support@swatride.pk</span>
+                <Link href="/contact" className="hover:text-white">Contact SWAT RIDE support</Link>
               </div>
-              <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-swat-400 shrink-0" />
-                <span>0300-SWATRIDE (Local Swat Support Line)</span>
-              </div>
-            </div>
+                          </div>
           </div>
 
           {/* Col 2: Services */}
