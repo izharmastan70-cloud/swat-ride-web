@@ -27,8 +27,7 @@ export default function AppDownloadPage() {
 
   // Configurable URL from environment placeholder
   const playStoreUrl =
-    process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL ||
-    'https://play.google.com/store/apps/details?id=pk.swatride.app.placeholder';
+    process.env.NEXT_PUBLIC_GOOGLE_PLAY_URL || '';
 
   const deepLinks = [
     { id: 'ride', label: 'Normal Ride', scheme: 'swatride://ride', icon: <Car className="w-4 h-4" /> },
@@ -59,9 +58,9 @@ export default function AppDownloadPage() {
                 className="w-14 h-14 rounded-2xl object-cover shadow-glow-emerald border border-white/20 shrink-0"
               />
               <div>
-                <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-swat-950/80 border border-swat-500/40 text-xs font-semibold text-swat-300">
+                <span className="inline-flex items-center gap-2 rounded-full border border-swat-500/40 bg-swat-950/80 px-3 py-1 text-xs font-semibold text-swat-300">
                   <Smartphone className="w-4 h-4 text-swat-400" />
-                  <span>ANDROID EXCLUSIVE • GOOGLE PLAY RELEASE</span>
+                  <span>SWAT RIDE • ANDROID APP</span>
                 </span>
                 <p className="text-xs text-mountain-400 mt-1">
                   Official Mobile Application for Swat, KPK
@@ -78,21 +77,22 @@ export default function AppDownloadPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-mountain-300 leading-relaxed max-w-2xl">
-              Experience transparent upfront fare estimates, background-checked local Swat drivers, hot food delivery, school transport, hotels, and 4x4 Kalam mountain tours in one lightweight application.
+              Explore rides, city-to-city journeys, food delivery, cargo, and student transport in one app. Service availability and booking confirmation are shown inside the app.
             </p>
 
             {/* Google Play CTA */}
             <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
-              <a
-                href={playStoreUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-3 px-8 py-4 rounded-2xl bg-swat-600 hover:bg-swat-500 text-white font-bold text-base shadow-lg shadow-swat-600/40 hover:shadow-swat-500/60 hover:-translate-y-0.5 transition-all w-full sm:w-auto"
-              >
-                <Download className="w-5 h-5" />
-                <span>Get it on Google Play</span>
-                <ExternalLink className="w-4 h-4 opacity-80" />
-              </a>
+              {playStoreUrl ? (
+                <a href={playStoreUrl} target="_blank" rel="noopener noreferrer" className="swat-focus-ring inline-flex min-h-12 w-full items-center justify-center gap-3 rounded-xl bg-gradient-to-r from-swat-600 to-swat-500 px-8 py-4 text-base font-bold text-white shadow-lg shadow-swat-600/25 transition-all hover:-translate-y-0.5 hover:from-swat-500 hover:to-swat-400 sm:w-auto">
+                  <Download className="w-5 h-5" />
+                  <span>Get the Android App</span>
+                  <ExternalLink className="w-4 h-4 opacity-80" />
+                </a>
+              ) : (
+                <div className="w-full rounded-xl border border-amber-400/30 bg-amber-400/10 px-5 py-4 text-sm font-medium text-amber-200 sm:w-auto">
+                  Official app download link will appear here once the public release link is configured.
+                </div>
+              )}
 
               {/* iOS Future Readiness Note */}
               <div className="p-3 rounded-xl bg-mountain-900 border border-mountain-800 text-xs text-mountain-400 text-center sm:text-left">
@@ -121,13 +121,12 @@ export default function AppDownloadPage() {
               </div>
 
               {/* Simulated QR Box */}
-              <div className="flex flex-col items-center justify-center p-6 rounded-2xl bg-mountain-950 border border-mountain-800 text-center space-y-3">
-                <div className="w-36 h-36 rounded-2xl bg-white p-3 flex items-center justify-center shadow-md">
-                  <QrCode className="w-32 h-32 text-mountain-950" />
+              <div className="flex flex-col items-center justify-center rounded-2xl border border-mountain-800 bg-mountain-950 p-6 text-center">
+                <div className="mb-3 flex h-16 w-16 items-center justify-center rounded-2xl border border-swat-500/30 bg-swat-500/10 text-swat-300">
+                  <Smartphone className="h-8 w-8" />
                 </div>
-                <p className="text-xs text-mountain-300 font-medium">
-                  Scan with your Android camera or QR reader to open Google Play
-                </p>
+                <p className="text-sm font-semibold text-white">Official download information</p>
+                <p className="mt-2 max-w-xs text-xs leading-relaxed text-mountain-400">A working QR code will be shown here after the public app download URL is configured.</p>
               </div>
 
               {/* Deep Link Architecture Preview */}
@@ -170,7 +169,7 @@ export default function AppDownloadPage() {
         <SectionHeader
           badge="Why Download"
           title="Designed for Your Daily Life in Swat"
-          subtitle="Discover why thousands across Mingora, Saidu Sharif, and Kalam trust the SWAT RIDE app."
+          subtitle="Explore the tools and services currently presented in the SWAT RIDE app."
         />
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
@@ -184,9 +183,9 @@ export default function AppDownloadPage() {
 
           <div className="p-6 rounded-2xl bg-mountain-900/80 border border-mountain-800 space-y-3">
             <ShieldCheck className="w-6 h-6 text-swat-400" />
-            <h3 className="text-lg font-bold text-white">Verified KPK Drivers</h3>
+            <h3 className="text-lg font-bold text-white">Driver Availability</h3>
             <p className="text-sm text-mountain-300 leading-relaxed">
-              All drivers hold verified CNICs, valid driving licenses, and clean security backgrounds in Swat.
+              Driver and vehicle options are displayed in the app according to current service-area supply.
             </p>
           </div>
 
@@ -212,7 +211,7 @@ export default function AppDownloadPage() {
           <HelpCircle className="w-8 h-8 text-swat-400 mx-auto" />
           <h3 className="text-xl font-bold text-white">Need Installation Assistance?</h3>
           <p className="text-xs text-mountain-400 max-w-md mx-auto">
-            If you encounter any issue downloading or installing the app on your Android smartphone, visit our Help Center or contact our Mingora support line.
+            For help with app access or installation, visit the Help Center. Website support requests are not yet connected to the live support CRM.
           </p>
           <div className="pt-2">
             <Link
