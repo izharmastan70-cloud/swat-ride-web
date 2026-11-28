@@ -28,7 +28,7 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
   if (!isOpen) return null;
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-mountain-950/95 backdrop-blur-2xl text-white overflow-y-auto lg:hidden">
+    <div role="dialog" aria-modal="true" aria-label="SWAT RIDE navigation" className="fixed inset-0 z-50 flex flex-col overflow-y-auto bg-mountain-950/95 text-white backdrop-blur-2xl lg:hidden">
       {/* Top Header Bar */}
       <div className="flex items-center justify-between px-6 py-4 border-b border-mountain-800 bg-mountain-900/60">
         <Link href="/" onClick={onClose} className="flex items-center gap-2">
@@ -74,8 +74,9 @@ export const MobileMenu: React.FC<MobileMenuProps> = ({
                 {hasChildren && (
                   <button
                     onClick={() => setExpandedIndex(isExpanded ? null : index)}
-                    className="p-2 text-mountain-400 hover:text-white focus:outline-none"
-                    aria-label="Toggle sub-menu"
+                    className="swat-focus-ring rounded-lg p-2 text-mountain-400 transition-colors hover:text-white"
+                    aria-expanded={isExpanded}
+                    aria-label={`Toggle ${itemLabel} submenu`}
                   >
                     {isExpanded ? <ChevronUp className="w-5 h-5" /> : <ChevronDown className="w-5 h-5" />}
                   </button>
