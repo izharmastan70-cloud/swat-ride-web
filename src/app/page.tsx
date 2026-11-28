@@ -232,7 +232,7 @@ export default function HomePage() {
       <section id="services" className="relative py-16 sm:py-24 bg-mountain-900/40 border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="The 6 Core Pillars"
+            badge="Core Services"
             title="Explore the SWAT RIDE Mobility & Service Ecosystem"
             subtitle="Engineered specifically for the terrain, valleys, and daily life of Swat District. Select any service to explore transparent features and step-by-step guidance."
           />
