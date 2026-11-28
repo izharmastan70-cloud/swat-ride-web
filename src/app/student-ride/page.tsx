@@ -25,23 +25,23 @@ import { cn } from '@/lib/utils';
 export default function StudentRidePage() {
   const safetyPillars = [
     {
-      title: 'Dedicated Monthly Package with Fixed Vetted Driver',
-      desc: 'Your child travels with the same background-checked driver every day. No random drivers or changing vehicles.',
+      title: 'Confirm your driver and vehicle details',
+      desc: 'Before a recurring plan begins, confirm the assigned provider, vehicle, route, schedule, and any planned substitutions directly with the service provider.'
       icon: <UserCheck className="w-6 h-6 text-emerald-400" />,
     },
     {
-      title: 'Authorized Guardian Handover Protocol',
-      desc: 'Drivers only release children to authorized drop-off guardians registered in the app with photo ID verification.',
+      title: 'Agree on guardian handover arrangements',
+      desc: 'Parents or guardians should agree in advance who may receive the child, how identity will be checked, and how schedule changes will be communicated.'
       icon: <Lock className="w-6 h-6 text-emerald-400" />,
     },
     {
-      title: 'Real-Time Daily Attendance Notifications',
-      desc: 'Receive timestamped alerts when your child boards from home, enters the school gates, and returns safely.',
+      title: 'Check available trip updates',
+      desc: 'Notifications or trip updates may be available depending on the current app version, service setup, permissions, and network connection.'
       icon: <Bell className="w-6 h-6 text-emerald-400" />,
     },
     {
-      title: 'Direct SOS Link to Parent & Safety Command Desk',
-      desc: 'Every trip features 24/7 SOS monitoring. In case of any traffic delay or issue, parents are updated immediately.',
+      title: 'Emergency planning and contact details',
+      desc: 'Agree on emergency contacts and a practical communication plan with the provider. App safety tools are not a substitute for contacting local emergency services.'
       icon: <ShieldAlert className="w-6 h-6 text-red-400" />,
     },
   ];
@@ -72,7 +72,7 @@ export default function StudentRidePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-mountain-300 leading-relaxed max-w-2xl">
-              Engineered for parental peace of mind across Mingora, Saidu Sharif, and Qambar. With background-checked fixed drivers, authorized guardian handovers, and real-time attendance alerts, your child is in safe hands.
+              Designed to help families review student transport options in Mingora, Saidu Sharif, and nearby areas. Confirm the provider, driver and vehicle details, route, schedule, and handover plan before a service starts.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
@@ -98,7 +98,7 @@ export default function StudentRidePage() {
             <div className="p-6 sm:p-8 rounded-3xl bg-gradient-to-br from-mountain-900 via-mountain-950 to-emerald-950/40 border border-emerald-500/30 shadow-glass-lg space-y-6">
               <div className="flex items-center justify-between border-b border-mountain-800 pb-4">
                 <h3 className="text-lg font-bold text-white">Daily Transit Protocol</h3>
-                <span className="text-xs text-emerald-400 font-semibold uppercase">Parent Alert Demo</span>
+                <span className="text-xs text-emerald-400 font-semibold uppercase">Illustrative Example</span>
               </div>
 
               <div className="space-y-4">
@@ -108,11 +108,11 @@ export default function StudentRidePage() {
                   </div>
                   <div>
                     <div className="flex items-center justify-between">
-                      <h4 className="text-sm font-bold text-white">07:30 AM — Home Pickup</h4>
-                      <span className="text-[10px] text-emerald-400 font-semibold">VERIFIED</span>
+                      <h4 className="text-sm font-bold text-white">Morning — Planned Pickup</h4>
+                      <span className="text-[10px] text-emerald-400 font-semibold">EXAMPLE</span>
                     </div>
                     <p className="text-xs text-mountain-400 mt-0.5">
-                      Fixed driver Tariq Khan boards student at Mingora doorstep.
+                      Example only: confirm the pickup point and assigned driver with the provider.
                     </p>
                   </div>
                 </div>
@@ -123,11 +123,11 @@ export default function StudentRidePage() {
                   </div>
                   <div>
                     <div className="flex items-center justify-between">
-                      <h4 className="text-sm font-bold text-white">07:50 AM — School Drop</h4>
+                      <h4 className="text-sm font-bold text-white">School — Arrival Check</h4>
                       <span className="text-[10px] text-emerald-400 font-semibold">VERIFIED</span>
                     </div>
                     <p className="text-xs text-mountain-400 mt-0.5">
-                      Student safely arrives at Saidu Sharif High School gate.
+                      Example only: agree how arrival updates will be shared, if available.
                     </p>
                   </div>
                 </div>
@@ -138,11 +138,11 @@ export default function StudentRidePage() {
                   </div>
                   <div>
                     <div className="flex items-center justify-between">
-                      <h4 className="text-sm font-bold text-white">02:10 PM — Guardian Handover</h4>
+                      <h4 className="text-sm font-bold text-white">Afternoon — Guardian Handover</h4>
                       <span className="text-[10px] text-emerald-400 font-semibold">VERIFIED</span>
                     </div>
                     <p className="text-xs text-mountain-400 mt-0.5">
-                      Driver confirms authorized guardian photo ID before releasing child.
+                      Example only: agree on the authorised receiving person and handover process.
                     </p>
                   </div>
                 </div>
@@ -150,7 +150,7 @@ export default function StudentRidePage() {
 
               <div className="text-center pt-2">
                 <p className="text-[11px] text-mountain-400">
-                  *All student routes are monitored by our 24/7 Mingora Safety Desk.
+                  *Illustrative schedule only. Tracking and alerts depend on the service setup and app availability.
                 </p>
               </div>
             </div>
@@ -159,9 +159,9 @@ export default function StudentRidePage() {
 
         {/* Trust Pillars Grid */}
         <SectionHeader
-          badge="Uncompromising Security"
-          title="Why Swat Parents Trust Our School Transport"
-          subtitle="We never compromise on safety. Discover our 4 trust-first operational standards."
+          badge="Family planning"
+          title="Questions to confirm before choosing student transport"
+          subtitle="Confirm the practical arrangements with the provider before your child’s first journey."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-20">
@@ -183,8 +183,8 @@ export default function StudentRidePage() {
 
         {/* Driver / Parent CTA */}
         <CTASection
-          title="Set Up Monthly School Transport for Your Child Today"
-          subtitle="Download the app to register your child’s school timetable and authorize trusted drop-off guardians."
+          title="Explore student transport options"
+          subtitle="Review the service information and confirm provider, route, schedule, fees, and handover arrangements before enrolling."
           primaryCtaText="Enroll in App"
           primaryCtaLink="/download"
           secondaryCtaText="Become a Student Driver"
