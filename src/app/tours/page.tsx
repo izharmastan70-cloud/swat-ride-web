@@ -68,13 +68,13 @@ export default function ToursServicePage() {
       icon: <Car className="w-5 h-5 text-emerald-400" />,
     },
     {
-      title: 'Certified Multilingual Local Guides',
+      title: 'Local guide options',
       desc: 'Ask whether a local guide is available for your selected itinerary and confirm language, experience, and price before booking.',
       icon: <Compass className="w-5 h-5 text-emerald-400" />,
     },
     {
       title: 'Integrated Hotel Stays',
-      desc: 'Your tour package seamlessly synchronizes with verified hotels and guest houses across Mingora and Kalam.',
+      desc: 'Ask whether accommodation can be arranged for your itinerary and confirm the property, price, and booking terms separately.',
       icon: <Hotel className="w-5 h-5 text-emerald-400" />,
     },
     {
@@ -217,7 +217,7 @@ export default function ToursServicePage() {
                     href="/download"
                     className="text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-600/20 hover:bg-emerald-600/40 text-emerald-300 border border-emerald-500/30 transition-colors"
                   >
-                    Book Package
+                    View in App
                   </Link>
                 </div>
               </div>
@@ -266,7 +266,7 @@ export default function ToursServicePage() {
 
           <div className="p-8 rounded-3xl bg-gradient-to-br from-mountain-900 to-mountain-950 border border-mountain-800 space-y-4">
             <Compass className="w-10 h-10 text-amber-400" />
-            <h3 className="text-2xl font-bold text-white">Become a Certified Tour Guide</h3>
+            <h3 className="text-2xl font-bold text-white">Become a Local Tour Guide</h3>
             <p className="text-sm text-mountain-300 leading-relaxed">
               Fluent in English, Pashto, or Urdu? Share Swat’s Gandhara heritage and alpine trails with visitors and earn professional storytelling fees.
             </p>
