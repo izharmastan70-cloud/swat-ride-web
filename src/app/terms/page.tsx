@@ -45,7 +45,7 @@ export default function TermsOfServicePage() {
   return (
     <div className="relative py-10 sm:py-14">
       <div className="mx-auto max-w-4xl px-4 sm:px-6 lg:px-8">
-        <Breadcrumbs items={[{ label: 'Legal & Privacy', href: '/terms' }, { label: 'Terms of Service' }]} />
+        <Breadcrumbs items={[{ label: 'Legal & Privacy', href: '/terms' }, { label: 'Terms & Conditions' }]} />
         <div className="mb-7 flex items-start gap-3 rounded-2xl border border-amber-500/30 bg-amber-950/40 p-4 text-xs leading-relaxed text-amber-100 sm:p-5">
           <AlertCircle className="mt-0.5 h-5 w-5 shrink-0 text-amber-300" />
           <div><strong className="mb-1 block text-sm text-white">Draft policy — legal review required</strong>This editable draft is provided for initial website information. It must be reviewed and completed by qualified legal counsel in Pakistan before commercial launch.</div>
