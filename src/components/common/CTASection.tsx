@@ -16,8 +16,8 @@ export interface CTASectionProps {
 }
 
 export const CTASection: React.FC<CTASectionProps> = ({
-  title = 'Ready to Experience Swat’s Most Trusted Mobility Platform?',
-  subtitle = 'Download the SWAT RIDE app today for upfront fare estimates, verified local drivers, hot food delivery, and 4x4 Kalam mountain tours.',
+  title = 'Move Around Swat. Manage More in One App.',
+  subtitle = 'Explore rides, city-to-city travel, food delivery, cargo, student transport, and travel services from one local platform.',
   primaryCtaText = 'Download Android App',
   primaryCtaLink = '/download',
   secondaryCtaText = 'Explore Partner Roles',
@@ -35,7 +35,7 @@ export const CTASection: React.FC<CTASectionProps> = ({
         {/* Top trust badge */}
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-xs font-semibold text-swat-300 mb-6 backdrop-blur-md">
           <ShieldCheck className="w-4 h-4 text-swat-400" />
-          <span>Verified Security • Transparent Upfront Fares • Swat, KPK</span>
+          <span>One local platform for everyday journeys and services</span>
         </div>
 
         <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight max-w-3xl mx-auto">
@@ -50,7 +50,7 @@ export const CTASection: React.FC<CTASectionProps> = ({
         <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
           <Link
             href={primaryCtaLink}
-            className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-swat-600 hover:bg-swat-500 text-white font-bold text-base shadow-lg shadow-swat-600/40 hover:shadow-swat-500/60 hover:-translate-y-0.5 transition-all duration-200 w-full sm:w-auto"
+            className="swat-focus-ring inline-flex min-h-12 w-full items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-swat-600 to-swat-500 px-8 py-4 text-base font-bold text-white shadow-lg shadow-swat-600/25 transition-all duration-200 hover:-translate-y-0.5 hover:from-swat-500 hover:to-swat-400 sm:w-auto"
           >
             <Download className="w-5 h-5" />
             <span>{primaryCtaText}</span>
@@ -58,7 +58,7 @@ export const CTASection: React.FC<CTASectionProps> = ({
 
           <Link
             href={secondaryCtaLink}
-            className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-semibold text-base border border-white/15 backdrop-blur-md hover:-translate-y-0.5 transition-all duration-200 w-full sm:w-auto"
+            className="swat-focus-ring inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/10 px-8 py-4 text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/15 sm:w-auto"
           >
             <span>{secondaryCtaText}</span>
             <ArrowRight className="w-4 h-4" />
