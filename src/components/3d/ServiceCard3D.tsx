@@ -102,19 +102,13 @@ export const ServiceCard3D: React.FC<ServiceCard3DProps> = ({
           {/* Top Bar: Icon & Optional Badge */}
           <div className="absolute top-4 left-4 right-4 flex items-center justify-between z-10">
             <div
-              className="flex items-center justify-center w-10 h-10 rounded-xl bg-mountain-950/90 border border-white/20 shadow-sm transition-transform duration-300 group-hover:scale-110"
-              style={{ color: service.themeColor }}
+              className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/20 bg-mountain-950/90 text-swat-300 shadow-sm transition-transform duration-300 group-hover:scale-105"
             >
               <IconComponent className="w-5 h-5" />
             </div>
             {badgeText && (
               <span
-                className="px-2.5 py-1 text-xs font-semibold rounded-full uppercase tracking-wider border backdrop-blur-md"
-                style={{
-                  backgroundColor: `${service.themeColor}30`,
-                  borderColor: `${service.themeColor}60`,
-                  color: service.themeColor,
-                }}
+                className="rounded-full border border-swat-400/40 bg-mountain-950/85 px-2.5 py-1 text-xs font-semibold uppercase tracking-wider text-swat-300 backdrop-blur-md"
               >
                 {badgeText}
               </span>
@@ -144,7 +138,7 @@ export const ServiceCard3D: React.FC<ServiceCard3DProps> = ({
             </Link>
             <Link
               href={service.ctaLink}
-              className="text-xs font-medium px-3 py-1.5 rounded-lg bg-swat-600/20 hover:bg-swat-600/40 text-swat-300 border border-swat-500/30 transition-colors"
+              className="swat-focus-ring rounded-lg border border-swat-400/40 bg-swat-500/10 px-3 py-2 text-xs font-semibold text-swat-300 transition-colors hover:bg-swat-500/20"
             >
               {ctaText}
             </Link>
