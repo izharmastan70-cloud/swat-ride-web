@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     '',
     '/ride',
+    '/city-to-city',
     '/food',
     '/cargo',
     '/student-ride',
