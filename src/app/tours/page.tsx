@@ -64,12 +64,12 @@ export default function ToursServicePage() {
     },
     {
       title: 'Rugged 4x4 Mountain Vehicles',
-      desc: 'We dispatch specialized 4x4 Jeeps, Prados, and Surfs engineered for unpaved high-altitude river trails.',
+      desc: 'Check the vehicle type and suitability for your selected route with the provider before confirming a mountain journey.',
       icon: <Car className="w-5 h-5 text-emerald-400" />,
     },
     {
       title: 'Certified Multilingual Local Guides',
-      desc: 'Every tour includes or can be paired with a certified local guide fluent in English, Urdu, and Pashto.',
+      desc: 'Ask whether a local guide is available for your selected itinerary and confirm language, experience, and price before booking.',
       icon: <Compass className="w-5 h-5 text-emerald-400" />,
     },
     {
@@ -78,8 +78,8 @@ export default function ToursServicePage() {
       icon: <Hotel className="w-5 h-5 text-emerald-400" />,
     },
     {
-      title: 'Uncompromising Mountain Safety & SOS',
-      desc: 'All 4x4 drivers undergo strict high-altitude safety training, with 24/7 SOS tracking across challenging terrain.',
+      title: 'Mountain travel preparation',
+      desc: 'Check weather, road access, daylight, vehicle condition, and local advisories. Mobile coverage and app safety features may be limited in remote areas.',
       icon: <ShieldAlert className="w-5 h-5 text-red-400" />,
     },
   ];
@@ -110,7 +110,7 @@ export default function ToursServicePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-mountain-300 leading-relaxed max-w-2xl">
-              Discover Kalam Valley, Mahodand Lake, Ushu Forest, and Malam Jabba with rugged 4x4 Jeeps, certified multilingual tour guides, and integrated hotel packages. Engineered for safe, unforgettable family adventures.
+              Explore destinations such as Kalam Valley, Mahodand Lake, Ushu Forest, and Malam Jabba. Vehicle, guide, accommodation, route access, and availability must be confirmed for each trip.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
@@ -136,7 +136,7 @@ export default function ToursServicePage() {
             <div className="p-6 rounded-3xl bg-mountain-900 border border-mountain-800 shadow-glass-lg space-y-4">
               <div className="flex items-center justify-between border-b border-mountain-800 pb-3">
                 <h3 className="text-base font-bold text-white">Popular Kalam 4x4 Expedition</h3>
-                <span className="text-xs text-emerald-400 font-semibold">Featured Route</span>
+                <span className="text-xs text-emerald-400 font-semibold">Example Route</span>
               </div>
 
               <div className="rounded-2xl overflow-hidden relative h-48 bg-mountain-800">
@@ -158,7 +158,7 @@ export default function ToursServicePage() {
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="font-semibold text-white">Guide Support:</span>
-                  <span>Certified Multilingual Guide Included</span>
+                  <span>Guide availability to be confirmed</span>
                 </div>
               </div>
 
@@ -177,9 +177,9 @@ export default function ToursServicePage() {
 
         {/* Featured Packages Grid */}
         <SectionHeader
-          badge="Curated Expeditions"
-          title="Featured Swat Tourism Packages"
-          subtitle="All packages include verified 4x4 vehicles, certified drivers, and optional local guide accompaniment."
+          badge="Example itineraries"
+          title="Example Swat tourism itineraries"
+          subtitle="These route ideas are illustrative only, not confirmed tours, prices, vehicles, or guide bookings. Confirm every detail before making plans."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
@@ -228,8 +228,8 @@ export default function ToursServicePage() {
         {/* 6 Core Pillars of Swat Tourism */}
         <SectionHeader
           badge="Complete Ecosystem"
-          title="Why SWAT RIDE is Swat’s #1 Mountain Tourism Partner"
-          subtitle="We combine rugged transport, heritage storytelling, and hotel integration in a single verified platform."
+          title="Plan a Swat trip with clear details"
+          subtitle="Explore destinations and check transport, guide, accommodation, and road conditions separately before confirming a trip."
         />
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-20">
@@ -253,7 +253,7 @@ export default function ToursServicePage() {
             <Car className="w-10 h-10 text-emerald-400" />
             <h3 className="text-2xl font-bold text-white">Own a 4x4 Jeep or Prado?</h3>
             <p className="text-sm text-mountain-300 leading-relaxed">
-              Accept high-altitude expedition bookings for Kalam, Ushu Forest, and Mahodand Lake. Earn premium tourism rates with weekly transparent payouts.
+              Review the current partner requirements and route suitability before applying for tourism driving opportunities.
             </p>
             <Link
               href="/tourism-driver"
