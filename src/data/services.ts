@@ -103,13 +103,13 @@ export const SWAT_SERVICES: ServiceItem[] = [
     features: [
       {
         en: 'Menus from participating restaurant partners where available',
-        ur: 'سوات کے تصدیق شدہ ریسٹورانٹ پارٹنرز کا بہترین مینیو',
-        ps: 'د سوات د تایید شویو رستورانتونو غوره مینیو',
+        ur: 'شامل ریسٹورانٹس کے مینیو، جہاں دستیاب ہوں',
+        ps: 'د ګډون کوونکو رستورانتونو مېنو، که موجود وي',
       },
       {
         en: 'Order status and delivery updates when available',
-        ur: 'کچن میں تیاری اور رائیڈر کا لائیو ٹریکنگ نظام',
-        ps: 'د پخلنځي چمتووالي او رایډر ژوندۍ څارنه',
+        ur: 'ایپ میں دستیاب ہونے پر آرڈر کی صورتحال اور ڈیلیوری اپ ڈیٹس',
+        ps: 'که په اپ کې موجود وي د فرمایش حالت او د سپارلو تازه معلومات',
       },
       {
         en: 'Delivery and handling details shown by the restaurant or rider',
@@ -274,7 +274,7 @@ export const SWAT_SERVICES: ServiceItem[] = [
       {
         stepNumber: 3,
         title: { en: 'Daily Safe Transit & Alerts', ur: 'روزانہ محفوظ سفر اور الرٹس', ps: 'ورځنی خوندي سفر او خبرتیاوې' },
-        description: { en: 'Use trip updates or notifications if they are available and enabled for your service.', ur: 'بچے کے سوار ہونے، اسکول پہنچنے اور خیریت سے گھر واپسی پر فوری الرٹس حاصل کریں۔', ps: 'د ماشوم سواری، ښوونځي ته رسیدو او په خوندیتوب د راستنیدو فوری خبرتیاوې ترلاسه کړئ.' },
+        description: { en: 'Use trip updates or notifications if they are available and enabled for your service.', ur: 'ایپ میں دستیاب ہونے پر سفر کی اپ ڈیٹس یا اطلاعات دیکھیں۔', ps: 'که په اپ کې موجود وي د سفر تازه معلومات یا خبرتیاوې وګورئ.' },
       },
     ],
     ctaText: { en: 'Enroll Student in App', ur: 'ایپ میں اندراج کریں', ps: 'په ایپ کې ثبت شئ' },
@@ -417,7 +417,7 @@ export const SWAT_SERVICES: ServiceItem[] = [
       {
         stepNumber: 3,
         title: { en: 'Experience Majestic Swat', ur: 'خوبصورت سوات کا تجربہ کریں', ps: 'د ښکلي سوات تجربه وکړئ' },
-        description: { en: 'Enjoy breathtaking valleys with complete safety and local hospitality.', ur: 'مکمل حفاظت اور مہمان نوازی کے ساتھ سوات کی وادیوں سے لطف اندوز ہوں۔', ps: 'د بشپړ خوندیتوب او میلمه پالنې سره د سوات له درو خوند واخلئ.' },
+        description: { en: 'Enjoy breathtaking valleys with complete safety and local hospitality.', ur: 'سفر سے پہلے موسم، سڑک اور گاڑی کے حالات کی تصدیق کریں۔', ps: 'د سفر مخکې د هوا، سړک او موټر حالت تایید کړئ.' },
       },
     ],
     ctaText: { en: 'Explore Swat Tours in App', ur: 'ایپ میں ٹورز دیکھیں', ps: 'په ایپ کې چکرونه وګورئ' },
