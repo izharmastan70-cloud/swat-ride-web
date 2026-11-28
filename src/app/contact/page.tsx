@@ -1,13 +1,11 @@
-import { MessageSquare } from 'lucide-react';
+import Link from 'next/link';
+import { MessageSquare, ShieldAlert, Smartphone, CircleHelp } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
-import { Input } from '@/components/ui/Input';
-import { Textarea } from '@/components/ui/Textarea';
-import { Button } from '@/components/ui/Button';
-import { cn } from '@/lib/utils';
 
+export default function ContactFeedbackPage() {
   return (
-    <div className="relative py-12 sm:py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <main className="relative py-12 sm:py-16">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <Breadcrumbs
           items={[
             { label: 'Support & Help', href: '/help' },
@@ -15,59 +13,59 @@ import { cn } from '@/lib/utils';
           ]}
         />
 
-        {/* Hero */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-swat-950/80 border border-swat-500/40 text-xs font-semibold text-swat-300">
-            <MessageSquare className="w-4 h-4 text-swat-400" />
-            <span>SWAT RIDE • Public Feedback & Support Desk</span>
+        <section className="mx-auto mb-12 max-w-3xl space-y-4 text-center">
+          <span className="inline-flex items-center gap-2 rounded-full border border-swat-500/40 bg-swat-950/80 px-3.5 py-1.5 text-xs font-semibold text-swat-300">
+            <MessageSquare className="h-4 w-4 text-swat-400" />
+            SWAT RIDE • Support & Feedback
           </span>
-
-          <h1 className="text-4xl sm:text-5xl font-black text-white tracking-tight">
-            We Value Your Voice in Swat
-          </h1>
-
-          <p className="text-base text-mountain-300 leading-relaxed">
-            For booking and account help, use the Help & Support section in the SWAT RIDE app. Website ticket submission is not connected to the support CRM yet, so this page will not pretend that a message has been received.
+          <h1 className="text-4xl font-black tracking-tight text-white sm:text-5xl">How can we help?</h1>
+          <p className="text-base leading-relaxed text-mountain-300">
+            For booking and account help, use the Help & Support section in the SWAT RIDE app.
+            Website ticket submission is not connected to the support CRM yet.
           </p>
-        </div>
+        </section>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-6xl mx-auto items-start">
-          {/* Left Form Col */}
-          <div className="lg:col-span-7">
-            <div className="p-8 rounded-3xl bg-mountain-900/80 border border-mountain-800 shadow-glass-lg space-y-6">
-              <div className="border-b border-mountain-800 pb-4">
-                <h2 className="text-xl font-bold text-white">Website support form — coming soon</h2>
-                <p className="text-xs text-mountain-400 mt-1">
-                  We are connecting this form to the official support ticket system. Until that integration is tested, please do not enter personal or trip information here.
-                </p>
-              </div>
-              <div className="rounded-2xl border border-amber-500/30 bg-amber-950/20 p-5 space-y-3">
-                <p className="font-semibold text-amber-200">No ticket is created from this website page yet.</p>
-                <p className="text-sm leading-relaxed text-mountain-300">For an existing booking or account issue, open Help & Support inside the SWAT RIDE app. For immediate danger, contact local emergency services; do not rely on this website for emergency dispatch.</p>
-                <a href="/download" className="inline-flex items-center justify-center rounded-xl bg-swat-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-swat-500">Get the SWAT RIDE app</a>
-                <a href="/help" className="ml-2 inline-flex items-center justify-center rounded-xl border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/5">Read Help & FAQ</a>
-              </div>
-
-              <p className="text-xs text-mountain-400">The public website form is intentionally paused until a secure CRM endpoint, spam protection, and delivery confirmation are verified.</p>
+        <section className="grid grid-cols-1 gap-6 lg:grid-cols-2">
+          <article className="space-y-5 rounded-3xl border border-mountain-800 bg-mountain-900/80 p-7 shadow-glass-lg sm:p-8">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-swat-500/30 bg-swat-950/70">
+              <Smartphone className="h-6 w-6 text-swat-300" />
             </div>
-          </div>
-
-          {/* Right Col: Safe contact guidance */}
-          <div className="lg:col-span-5 space-y-6">
-            <div className="p-8 rounded-3xl bg-mountain-900/80 border border-mountain-800 space-y-5 shadow-glass-sm">
-              <h3 className="text-xl font-bold text-white">Need help with SWAT RIDE?</h3>
-              <div className="space-y-3 text-sm text-mountain-300">
-                <p>Use the in-app Help & Support section for ride, food, cargo, student transport, and account-related questions.</p>
-                <p>Website support ticket creation will be enabled after the CRM connection and security checks are complete.</p>
-              </div>
-              <a href="/help" className="inline-flex items-center justify-center rounded-xl border border-swat-500/40 bg-swat-950/50 px-5 py-3 text-sm font-semibold text-swat-200 hover:bg-swat-900/70">Open Help & FAQ</a>
-              <div className="rounded-2xl border border-red-500/30 bg-red-950/20 p-4 text-xs leading-relaxed text-red-100">
-                <strong>Emergency notice:</strong> This website is not an emergency response service. If you are in immediate danger, contact local emergency services.
-              </div>
+            <h2 className="text-2xl font-bold text-white">Support through the app</h2>
+            <p className="text-sm leading-relaxed text-mountain-300">
+              For ride, food, cargo, student transport, or account questions, open Help & Support in your SWAT RIDE app.
+              This is the existing customer support route while the website CRM connection is being completed.
+            </p>
+            <div className="flex flex-col gap-3 sm:flex-row">
+              <Link href="/download" className="inline-flex items-center justify-center gap-2 rounded-xl bg-swat-600 px-5 py-3 text-sm font-bold text-white transition hover:bg-swat-500">
+                Download the app
+              </Link>
+              <Link href="/help" className="inline-flex items-center justify-center gap-2 rounded-xl border border-white/15 px-5 py-3 text-sm font-semibold text-white transition hover:bg-white/5">
+                <CircleHelp className="h-4 w-4" /> Help & FAQ
+              </Link>
             </div>
-          </div>
-        </div>
+          </article>
+
+          <article className="space-y-5 rounded-3xl border border-amber-500/25 bg-mountain-900/80 p-7 shadow-glass-sm sm:p-8">
+            <div className="flex h-12 w-12 items-center justify-center rounded-2xl border border-amber-500/30 bg-amber-950/40">
+              <ShieldAlert className="h-6 w-6 text-amber-300" />
+            </div>
+            <h2 className="text-2xl font-bold text-white">Website support form — coming soon</h2>
+            <p className="text-sm leading-relaxed text-mountain-300">
+              We are preparing a secure connection to the official support ticket system. Until the CRM endpoint,
+              spam protection, and delivery confirmation have been tested, this website will not collect your
+              personal details or claim that a ticket has been created.
+            </p>
+            <p className="rounded-2xl border border-amber-500/20 bg-amber-950/20 p-4 text-xs leading-relaxed text-amber-100">
+              No support ticket is created from this page at present. Please do not send trip details or personal
+              information through an unconnected website form.
+            </p>
+            <p className="text-xs leading-relaxed text-mountain-400">
+              Emergency notice: this website is not an emergency response service. If you are in immediate danger,
+              contact local emergency services. Do not rely on this page for emergency dispatch.
+            </p>
+          </article>
+        </section>
       </div>
-    </div>
+    </main>
   );
 }
