@@ -47,8 +47,8 @@ export default function RideServicePage() {
     },
     {
       step: '03',
-      title: 'Instant Driver Matching',
-      desc: 'Our intelligent Mingora dispatch connects you to the nearest background-checked KPK driver in seconds.',
+      title: 'Check Driver Availability',
+      desc: 'Review the driver and vehicle options shown in the app. Confirmation depends on an eligible partner being available for your route and time.',
       icon: <UserCheck className="w-5 h-5 text-swat-400" />,
     },
     {
@@ -60,13 +60,13 @@ export default function RideServicePage() {
     {
       step: '05',
       title: 'Flexible Payment Options',
-      desc: 'Pay cash on arrival or use in-app SWAT RIDE wallet balance with instant digital receipts.',
+      desc: 'Choose only from the payment options actually displayed in your app at booking confirmation; available methods may vary.',
       icon: <CreditCard className="w-5 h-5 text-swat-400" />,
     },
     {
       step: '06',
-      title: 'Rating & Verified SOS Safety',
-      desc: 'Rate your driver to maintain high community standards. 24/7 emergency SOS protection is active on every trip.',
+      title: 'Trip Feedback & Safety Options',
+      desc: 'Share feedback after a completed trip. Any in-app safety tools depend on app version, permissions, connectivity, and availability.',
       icon: <ShieldAlert className="w-5 h-5 text-red-400" />,
     },
   ];
@@ -97,7 +97,7 @@ export default function RideServicePage() {
             </h1>
 
             <p className="text-base sm:text-lg text-mountain-300 leading-relaxed max-w-2xl">
-              Travel comfortably across Mingora, Saidu Sharif, Fiza Gat, Bahrain, and Kalam. No bargaining over fares, no hidden surcharges—just transparent upfront estimates and background-checked local drivers you can trust.
+              Explore ride options for Mingora, Saidu Sharif, and selected Swat routes. Review the fare estimate and available driver details shown in the app before confirming; availability can vary by route and time.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center gap-4 pt-2">
@@ -142,7 +142,7 @@ export default function RideServicePage() {
               <div className="p-6 sm:p-8 pt-2 space-y-6">
                 <div className="flex items-center justify-between border-b border-mountain-800 pb-4">
                   <h3 className="text-lg font-bold text-white">Upfront Fare Calculator</h3>
-                  <span className="text-xs text-swat-400 font-semibold uppercase">Live Demo</span>
+                  <span className="text-xs text-swat-400 font-semibold uppercase">Illustrative Demo</span>
                 </div>
 
               <div className="space-y-4">
@@ -213,7 +213,7 @@ export default function RideServicePage() {
               </div>
 
               <p className="text-[11px] text-mountain-400 text-center">
-                *Demo estimate based on standard Mingora to Saidu Sharif municipal tariff.
+                Illustrative sample only — these amounts are not live quotes and are not connected to the app fare engine. Check the app for a current fare estimate.
               </p>
             </div>
             </div>
@@ -248,7 +248,7 @@ export default function RideServicePage() {
         {/* Driver CTA Banner */}
         <CTASection
           title="Drive with Swat’s Own Mobility Platform"
-          subtitle="Own a car in Mingora or Saidu Sharif? Enjoy flexible hours, fair commissions, and weekly transparent payouts."
+          subtitle="Interested in driving with SWAT RIDE? Review the current partner requirements and onboarding information before applying."
           primaryCtaText="Apply to Become a Driver"
           primaryCtaLink="/driver"
           secondaryCtaText="Download Rider App"
