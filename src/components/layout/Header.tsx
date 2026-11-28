@@ -3,7 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, ChevronDown, Download, ShieldCheck, Car, Store, Bike, Truck, GraduationCap, Hotel, Mountain, Compass } from 'lucide-react';
+import { Menu, Download } from 'lucide-react';
 import { PRIMARY_NAV_ITEMS } from '@/data/navigation';
 import { Locale } from '@/types';
 import { translateText } from '@/i18n/dictionaries';
@@ -16,171 +16,111 @@ export interface HeaderProps {
   onLocaleChange?: (locale: Locale) => void;
 }
 
-const PARTNER_ICONS: Record<string, React.ReactNode> = {
-  Car: <Car className="w-4 h-4 text-swat-400" />,
-  Store: <Store className="w-4 h-4 text-amber-400" />,
-  Bike: <Bike className="w-4 h-4 text-emerald-400" />,
-  Truck: <Truck className="w-4 h-4 text-sky-400" />,
-  GraduationCap: <GraduationCap className="w-4 h-4 text-purple-400" />,
-  Hotel: <Hotel className="w-4 h-4 text-teal-400" />,
-  Mountain: <Mountain className="w-4 h-4 text-emerald-300" />,
-  Compass: <Compass className="w-4 h-4 text-yellow-400" />,
-};
-
 export const Header: React.FC<HeaderProps> = ({
   locale = 'en',
   onLocaleChange = () => {},
 }) => {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
-  const [activeMegaMenu, setActiveMegaMenu] = useState<string | null>(null);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
   const pathname = usePathname();
 
   useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 20);
-    };
-    window.addEventListener('scroll', handleScroll);
+    const handleScroll = () => setIsScrolled(window.scrollY > 20);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
+
+  // Keep the desktop header calm and readable; the full service/partner directory
+  // remains available from the always-visible menu button.
+  const desktopItems = PRIMARY_NAV_ITEMS.slice(0, 5);
 
   return (
     <>
       <header
         className={cn(
-          'sticky top-0 z-40 w-full transition-all duration-300',
+          'sticky top-0 z-40 w-full border-b transition-all duration-300',
           isScrolled
-            ? 'bg-mountain-950/90 backdrop-blur-xl border-b border-white/10 shadow-glass-md py-3'
-            : 'bg-gradient-to-b from-mountain-950/80 to-transparent py-4'
+            ? 'border-white/10 bg-mountain-950/95 py-2.5 shadow-glass-md backdrop-blur-xl'
+            : 'border-white/5 bg-mountain-950/85 py-3 backdrop-blur-lg'
         )}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between">
-            {/* Logo / Brand identity */}
-            <Link href="/" className="flex items-center gap-2.5 group">
+        <div className="mx-auto max-w-7xl px-3 sm:px-6 lg:px-8">
+          <div className="flex min-h-12 items-center justify-between gap-3 sm:gap-5">
+            <Link
+              href="/"
+              aria-label="SWAT RIDE home"
+              className="group flex min-w-0 shrink-0 items-center gap-2.5 sm:gap-3"
+            >
               <img
                 src="/logo.jpg"
-                alt="SWAT RIDE Official Logo"
-                className="w-10 h-10 rounded-xl object-cover shadow-glow-emerald border border-white/20 transition-transform duration-300 group-hover:scale-105"
+                alt="SWAT RIDE logo"
+                className="h-9 w-9 rounded-xl border border-white/20 object-cover shadow-glow-emerald transition-transform duration-300 group-hover:scale-105 sm:h-11 sm:w-11"
               />
-              <div className="flex flex-col">
-                <span className="text-xl font-black tracking-tight text-white group-hover:text-swat-300 transition-colors">
+              <span className="flex min-w-0 flex-col">
+                <span className="whitespace-nowrap text-[17px] font-black leading-tight tracking-tight text-white transition-colors group-hover:text-swat-300 sm:text-xl">
                   SWAT RIDE
                 </span>
-                <span className="text-[10px] font-bold tracking-widest uppercase text-swat-400 -mt-1">
-                  Swat • KPK • Pakistan
+                <span className="mt-0.5 whitespace-nowrap text-[9px] font-bold uppercase tracking-[0.16em] text-swat-400 sm:text-[10px] sm:tracking-[0.2em]">
+                  Swat · KPK · Pakistan
                 </span>
-              </div>
+              </span>
             </Link>
 
-            {/* Desktop Navigation */}
-            <nav className="hidden lg:flex items-center space-x-1 xl:space-x-2">
-              {PRIMARY_NAV_ITEMS.map((item, index) => {
-                const labelText = translateText(item.label, locale);
-                const hasChildren = item.children && item.children.length > 0;
-                const isActive = pathname === item.href;
-
-                if (hasChildren) {
-                  return (
-                    <div
-                      key={index}
-                      className="relative"
-                      onMouseEnter={() => setActiveMegaMenu(item.href)}
-                      onMouseLeave={() => setActiveMegaMenu(null)}
-                    >
-                      <button
-                        className={cn(
-                          'inline-flex items-center gap-1 px-3.5 py-2 text-sm font-semibold rounded-xl transition-colors',
-                          isActive || activeMegaMenu === item.href
-                            ? 'text-swat-400 bg-white/10'
-                            : 'text-mountain-200 hover:text-white hover:bg-white/5'
-                        )}
-                      >
-                        <span>{labelText}</span>
-                        <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200" />
-                      </button>
-
-                      {/* Mega Menu Dropdown */}
-                      {activeMegaMenu === item.href && (
-                        <div className="absolute left-1/2 -translate-x-1/2 mt-2 w-[680px] rounded-2xl bg-mountain-900/95 backdrop-blur-2xl border border-white/15 shadow-glass-lg p-6 grid grid-cols-3 gap-4 z-50">
-                          {item.children!.map((child, cIdx) => (
-                            <Link
-                              key={cIdx}
-                              href={child.href}
-                              onClick={() => setActiveMegaMenu(null)}
-                              className="flex items-start gap-3 p-3 rounded-xl hover:bg-mountain-800/80 transition-colors group/item"
-                            >
-                              <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-mountain-950/80 border border-mountain-700/60 shrink-0">
-                                {child.iconName ? PARTNER_ICONS[child.iconName] || <ShieldCheck className="w-4 h-4" /> : null}
-                              </div>
-                              <div>
-                                <h4 className="text-sm font-bold text-white group-hover/item:text-swat-400 transition-colors">
-                                  {translateText(child.label, locale)}
-                                </h4>
-                                {child.description && (
-                                  <p className="text-xs text-mountain-400 mt-0.5 leading-snug">
-                                    {translateText(child.description, locale)}
-                                  </p>
-                                )}
-                              </div>
-                            </Link>
-                          ))}
-                        </div>
-                      )}
-                    </div>
-                  );
-                }
-
+            <nav aria-label="Main navigation" className="hidden min-w-0 flex-1 items-center justify-center gap-0.5 xl:flex">
+              {desktopItems.map((item, index) => {
+                const active = item.href === '/'
+                  ? pathname === '/'
+                  : pathname === item.href || pathname.startsWith(item.href + '/');
                 return (
                   <Link
                     key={index}
                     href={item.href}
+                    aria-current={active ? 'page' : undefined}
                     className={cn(
-                      'px-3.5 py-2 text-sm font-semibold rounded-xl transition-colors',
-                      isActive
-                        ? 'text-swat-400 bg-white/10'
-                        : 'text-mountain-200 hover:text-white hover:bg-white/5'
+                      'whitespace-nowrap rounded-lg px-2.5 py-2 text-[12px] font-semibold transition-colors 2xl:px-3 2xl:text-sm',
+                      active
+                        ? 'bg-swat-500/15 text-swat-300'
+                        : 'text-mountain-200 hover:bg-white/5 hover:text-white'
                     )}
                   >
-                    {labelText}
+                    {translateText(item.label, locale)}
                   </Link>
                 );
               })}
             </nav>
 
-            {/* Right CTAs & Language Switcher */}
-            <div className="hidden lg:flex items-center gap-3">
-              <LanguageSwitcher currentLocale={locale} onLocaleChange={onLocaleChange} />
+            <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+              <div className="hidden md:flex">
+                <LanguageSwitcher currentLocale={locale} onLocaleChange={onLocaleChange} />
+              </div>
 
               <Link
                 href="/download"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-swat-600 hover:bg-swat-500 text-white font-bold text-sm shadow-lg shadow-swat-600/30 hover:shadow-swat-500/50 hover:-translate-y-0.5 transition-all duration-200"
+                className="hidden min-h-10 items-center gap-2 rounded-xl bg-swat-600 px-3.5 text-xs font-bold text-white shadow-lg shadow-swat-600/20 transition-all hover:-translate-y-0.5 hover:bg-swat-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-swat-300 sm:inline-flex 2xl:px-4 2xl:text-sm"
               >
-                <Download className="w-4 h-4" />
+                <Download className="h-4 w-4" aria-hidden="true" />
                 <span>Download App</span>
               </Link>
-            </div>
-
-            {/* Mobile Hamburger Menu Trigger */}
-            <div className="flex items-center gap-2 lg:hidden">
-              <LanguageSwitcher currentLocale={locale} onLocaleChange={onLocaleChange} />
 
               <button
-                onClick={() => setIsMobileMenuOpen(true)}
-                className="p-2 text-mountain-200 hover:text-white bg-white/10 hover:bg-white/15 rounded-xl border border-white/10 transition-colors focus:outline-none focus:ring-2 focus:ring-swat-500"
-                aria-label="Open mobile menu"
+                type="button"
+                onClick={() => setIsMenuOpen(true)}
+                aria-label="Open SWAT RIDE site menu"
+                aria-expanded={isMenuOpen}
+                aria-haspopup="dialog"
+                className="inline-flex min-h-10 items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/[0.06] px-2.5 text-sm font-semibold text-white shadow-sm transition-all hover:border-swat-400/50 hover:bg-swat-500/15 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-swat-400 sm:px-3"
               >
-                <Menu className="w-6 h-6" />
+                <Menu className="h-5 w-5" aria-hidden="true" />
+                <span className="hidden sm:inline">Menu</span>
               </button>
             </div>
           </div>
         </div>
       </header>
 
-      {/* Responsive Mobile Drawer */}
       <MobileMenu
-        isOpen={isMobileMenuOpen}
-        onClose={() => setIsMobileMenuOpen(false)}
+        isOpen={isMenuOpen}
+        onClose={() => setIsMenuOpen(false)}
         navItems={PRIMARY_NAV_ITEMS}
         locale={locale}
         onLocaleChange={onLocaleChange}
