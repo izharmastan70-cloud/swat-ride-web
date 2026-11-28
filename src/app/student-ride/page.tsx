@@ -36,12 +36,12 @@ export default function StudentRidePage() {
     },
     {
       title: 'Check available trip updates',
-      desc: 'Notifications or trip updates may be available depending on the current app version, service setup, permissions, and network connection.'
+      desc: 'Notifications or trip updates may be available depending on the current app version, service setup, permissions, and network connection.',
       icon: <Bell className="w-6 h-6 text-emerald-400" />,
     },
     {
       title: 'Emergency planning and contact details',
-      desc: 'Agree on emergency contacts and a practical communication plan with the provider. App safety tools are not a substitute for contacting local emergency services.'
+      desc: 'Agree on emergency contacts and a practical communication plan with the provider. App safety tools are not a substitute for contacting local emergency services.',
       icon: <ShieldAlert className="w-6 h-6 text-red-400" />,
     },
   ];
@@ -124,7 +124,7 @@ export default function StudentRidePage() {
                   <div>
                     <div className="flex items-center justify-between">
                       <h4 className="text-sm font-bold text-white">School — Arrival Check</h4>
-                      <span className="text-[10px] text-emerald-400 font-semibold">VERIFIED</span>
+                      <span className="text-[10px] text-emerald-400 font-semibold">EXAMPLE</span>
                     </div>
                     <p className="text-xs text-mountain-400 mt-0.5">
                       Example only: agree how arrival updates will be shared, if available.
@@ -139,7 +139,7 @@ export default function StudentRidePage() {
                   <div>
                     <div className="flex items-center justify-between">
                       <h4 className="text-sm font-bold text-white">Afternoon — Guardian Handover</h4>
-                      <span className="text-[10px] text-emerald-400 font-semibold">VERIFIED</span>
+                      <span className="text-[10px] text-emerald-400 font-semibold">EXAMPLE</span>
                     </div>
                     <p className="text-xs text-mountain-400 mt-0.5">
                       Example only: agree on the authorised receiving person and handover process.
