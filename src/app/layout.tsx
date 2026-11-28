@@ -63,9 +63,6 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en" className={`${inter.variable} bg-mountain-950 text-white antialiased`}>
-      <head>
-        <link rel="canonical" href="https://swatride.pk" />
-      </head>
       <body className="min-h-screen flex flex-col bg-mountain-950 text-white selection:bg-swat-500 selection:text-white">
         <SchemaOrg type="Organization" data={GLOBAL_ORGANIZATION_SCHEMA} />
         <SchemaOrg type="SoftwareApplication" data={SOFTWARE_APP_SCHEMA} />
