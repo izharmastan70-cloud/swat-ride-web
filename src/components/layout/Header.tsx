@@ -50,8 +50,8 @@ export const Header: React.FC<HeaderProps> = ({
         className={cn(
           'sticky top-0 z-40 w-full transition-all duration-300',
           isScrolled
-            ? 'bg-mountain-950/90 backdrop-blur-xl border-b border-white/10 shadow-glass-md py-3'
-            : 'bg-gradient-to-b from-mountain-950/80 to-transparent py-4'
+            ? 'bg-mountain-950/95 backdrop-blur-xl border-b border-white/10 shadow-glass-md py-2.5'
+            : 'bg-mountain-950/85 backdrop-blur-md border-b border-white/5 py-3.5'
         )}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -89,6 +89,11 @@ export const Header: React.FC<HeaderProps> = ({
                       onMouseLeave={() => setActiveMegaMenu(null)}
                     >
                       <button
+                        type="button"
+                        aria-haspopup="true"
+                        aria-expanded={activeMegaMenu === item.href}
+                        onClick={() => setActiveMegaMenu(activeMegaMenu === item.href ? null : item.href)}
+                        onKeyDown={(event) => { if (event.key === 'Escape') setActiveMegaMenu(null); }}
                         className={cn(
                           'inline-flex items-center gap-1 px-3.5 py-2 text-sm font-semibold rounded-xl transition-colors',
                           isActive || activeMegaMenu === item.href
@@ -97,7 +102,7 @@ export const Header: React.FC<HeaderProps> = ({
                         )}
                       >
                         <span>{labelText}</span>
-                        <ChevronDown className="w-3.5 h-3.5 transition-transform duration-200" />
+                        <ChevronDown className={cn('w-3.5 h-3.5 transition-transform duration-200', activeMegaMenu === item.href && 'rotate-180')} />
                       </button>
 
                       {/* Mega Menu Dropdown */}
@@ -135,6 +140,7 @@ export const Header: React.FC<HeaderProps> = ({
                   <Link
                     key={index}
                     href={item.href}
+                    aria-current={isActive ? 'page' : undefined}
                     className={cn(
                       'px-3.5 py-2 text-sm font-semibold rounded-xl transition-colors',
                       isActive
@@ -154,7 +160,7 @@ export const Header: React.FC<HeaderProps> = ({
 
               <Link
                 href="/download"
-                className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-swat-600 hover:bg-swat-500 text-white font-bold text-sm shadow-lg shadow-swat-600/30 hover:shadow-swat-500/50 hover:-translate-y-0.5 transition-all duration-200"
+                className="swat-focus-ring inline-flex min-h-11 items-center gap-2 rounded-xl bg-gradient-to-r from-swat-600 to-swat-500 px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-swat-600/25 transition-all duration-200 hover:-translate-y-0.5 hover:from-swat-500 hover:to-swat-400 hover:shadow-glow-emerald"
               >
                 <Download className="w-4 h-4" />
                 <span>Download App</span>
