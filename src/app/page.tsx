@@ -79,7 +79,7 @@ export default function HomePage() {
               <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
                 <Link
                   href="/download"
-                  className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-swat-600 hover:bg-swat-500 text-white font-bold text-base shadow-lg shadow-swat-600/40 hover:shadow-swat-500/60 hover:-translate-y-0.5 transition-all duration-200 w-full sm:w-auto"
+                  className="swat-focus-ring inline-flex min-h-12 w-full items-center justify-center gap-2.5 rounded-xl bg-gradient-to-r from-swat-600 to-swat-500 px-8 py-4 text-base font-bold text-white shadow-lg shadow-swat-600/25 transition-all duration-200 hover:-translate-y-0.5 hover:from-swat-500 hover:to-swat-400 sm:w-auto"
                 >
                   <Download className="w-5 h-5" />
                   <span>Download Android App</span>
@@ -87,7 +87,7 @@ export default function HomePage() {
 
                 <a
                   href="#services"
-                  className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-white/10 hover:bg-white/15 text-white font-semibold text-base border border-white/15 backdrop-blur-md hover:-translate-y-0.5 transition-all duration-200 w-full sm:w-auto"
+                  className="swat-focus-ring inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-xl border border-white/15 bg-white/10 px-8 py-4 text-base font-semibold text-white backdrop-blur-md transition-all duration-200 hover:-translate-y-0.5 hover:bg-white/15 sm:w-auto"
                 >
                   <span>Explore Services</span>
                   <ArrowRight className="w-4 h-4" />
@@ -148,7 +148,7 @@ export default function HomePage() {
                 Terrain-Matched Swat Vehicle Fleet
               </h3>
               <p className="text-sm text-mountain-300 mt-2">
-                Every vehicle in our Swat network is inspected for mountain safety, braking performance, and passenger comfort across Mingora, Kalam, and Malam Jabba.
+                Explore vehicle categories for city rides, mountain journeys, student transport, and cargo. Actual options depend on service area and partner availability.
               </p>
             </div>
           </div>
@@ -232,12 +232,12 @@ export default function HomePage() {
       <section id="services" className="relative py-16 sm:py-24 bg-mountain-900/40 border-t border-white/5">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
-            badge="The 6 Core Pillars"
+            badge="Explore Our Services"
             title="Explore the SWAT RIDE Mobility & Service Ecosystem"
-            subtitle="Engineered specifically for the terrain, valleys, and daily life of Swat District. Select any service to explore transparent features and step-by-step guidance."
+            subtitle="Choose a service to see what it offers, how it works, and where to continue in the app. Availability may vary by location and partner supply."
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:gap-7">
             {SWAT_SERVICES.map((service) => (
               <ServiceCard3D key={service.id} service={service} />
             ))}
@@ -270,11 +270,11 @@ export default function HomePage() {
                   Select Service & Set Destination
                 </h3>
                 <p className="text-sm text-mountain-300 leading-relaxed">
-                  Choose between Normal Ride, Food Delivery, Cargo, Student Ride, Hotels, or Tours. Enter your Swat location to view instant upfront fare estimates before confirming.
+                  Choose a service, enter the required trip or order details, and review the information shown in the app before you submit a request.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-mountain-800/60 text-xs font-semibold text-swat-400">
-                Transparent Pricing Guarantee
+                Review the fare or order total shown in the app before you confirm.
               </div>
             </div>
 
@@ -291,11 +291,11 @@ export default function HomePage() {
                   Match with a Verified Local Partner
                 </h3>
                 <p className="text-sm text-mountain-300 leading-relaxed">
-                  Our system connects you with background-checked local drivers, thermal-bag food riders, or certified 4x4 mountain tour guides in seconds.
+                  If a suitable partner is available, the app will show the relevant booking or order status. A request is not confirmed until the app confirms it.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-mountain-800/60 text-xs font-semibold text-amber-400">
-                CNIC & License Verified
+                Partner and service availability can vary by location.
               </div>
             </div>
 
@@ -312,11 +312,11 @@ export default function HomePage() {
                   Track in Real-Time & Arrive Safely
                 </h3>
                 <p className="text-sm text-mountain-300 leading-relaxed">
-                  Monitor GPS tracking on the map, share your trip status with family, and pay conveniently via cash on delivery or SWAT RIDE wallet.
+                  Follow the trip or order information available in the app and use in-app support options when you need help.
                 </p>
               </div>
               <div className="mt-6 pt-4 border-t border-mountain-800/60 text-xs font-semibold text-sky-400">
-                24/7 SOS Support Included
+                Check the app for the available support and safety options.
               </div>
             </div>
           </div>
@@ -335,37 +335,37 @@ export default function HomePage() {
           />
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            <div className="p-6 rounded-2xl bg-mountain-900/50 border border-mountain-800 space-y-3">
+            <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-mountain-800/90 via-mountain-900 to-mountain-950 p-6 shadow-[0_16px_45px_rgba(0,0,0,0.24)] transition-all duration-300 hover:-translate-y-1 hover:border-swat-400/40 hover:shadow-[0_22px_55px_rgba(16,185,129,0.13)] space-y-4">
               <div className="w-10 h-10 rounded-xl bg-swat-600/20 text-swat-400 border border-swat-500/30 flex items-center justify-center">
                 <Wallet className="w-5 h-5" />
               </div>
               <h4 className="text-lg font-bold text-white">Upfront Fare Estimates</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Know your estimated ride fare before you book. No bargaining hassles in Mingora or surprise surcharges on mountain roads.
+                Review the fare estimate shown in the app for your selected trip before you place a ride request.
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-mountain-900/50 border border-mountain-800 space-y-3">
+            <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-mountain-800/90 via-mountain-900 to-mountain-950 p-6 shadow-[0_16px_45px_rgba(0,0,0,0.24)] transition-all duration-300 hover:-translate-y-1 hover:border-swat-400/40 hover:shadow-[0_22px_55px_rgba(16,185,129,0.13)] space-y-4">
               <div className="w-10 h-10 rounded-xl bg-amber-500/20 text-amber-400 border border-amber-500/30 flex items-center justify-center">
                 <ShieldCheck className="w-5 h-5" />
               </div>
               <h4 className="text-lg font-bold text-white">Verified KPK Drivers</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Every driver undergoes strict background checks, CNIC verification, and vehicle safety audits at our Mingora regional office.
+                Driver and vehicle options are shown according to the approval and availability status recorded by the service.
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-mountain-900/50 border border-mountain-800 space-y-3">
+            <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-mountain-800/90 via-mountain-900 to-mountain-950 p-6 shadow-[0_16px_45px_rgba(0,0,0,0.24)] transition-all duration-300 hover:-translate-y-1 hover:border-swat-400/40 hover:shadow-[0_22px_55px_rgba(16,185,129,0.13)] space-y-4">
               <div className="w-10 h-10 rounded-xl bg-red-600/20 text-red-400 border border-red-500/30 flex items-center justify-center">
                 <ShieldAlert className="w-5 h-5" />
               </div>
-              <h4 className="text-lg font-bold text-white">24/7 SOS & Privacy</h4>
+              <h4 className="text-lg font-bold text-white">In-app Safety & Support</h4>
               <p className="text-sm text-mountain-300 leading-relaxed">
-                Dedicated emergency SOS button and Trusted Contacts trip sharing. We never conduct secret mic/camera monitoring without lawful authority.
+                Review the safety and support tools available in the app. For emergencies, contact local emergency services directly.
               </p>
             </div>
 
-            <div className="p-6 rounded-2xl bg-mountain-900/50 border border-mountain-800 space-y-3">
+            <div className="group relative overflow-hidden rounded-3xl border border-white/10 bg-gradient-to-br from-mountain-800/90 via-mountain-900 to-mountain-950 p-6 shadow-[0_16px_45px_rgba(0,0,0,0.24)] transition-all duration-300 hover:-translate-y-1 hover:border-swat-400/40 hover:shadow-[0_22px_55px_rgba(16,185,129,0.13)] space-y-4">
               <div className="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 flex items-center justify-center">
                 <Mountain className="w-5 h-5" />
               </div>
