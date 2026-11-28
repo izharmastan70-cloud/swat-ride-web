@@ -241,8 +241,8 @@ export const SWAT_SERVICES: ServiceItem[] = [
     features: [
       {
         en: 'Monthly transport options with provider and schedule details confirmed in advance',
-        ur: 'مستقل اور تصدیق شدہ ڈرائیورز کے ساتھ ماہانہ پیکیج',
-        ps: 'د ثابت او تایید شویو چلوونکو سره میاشتني کڅوړې',
+        ur: 'ماہانہ ٹرانسپورٹ کے اختیارات؛ فراہم کنندہ اور اوقات پہلے طے کریں',
+        ps: 'د میاشتني ترانسپورت اختیارونه؛ وړاندې کوونکی او وختونه مخکې تایید کړئ',
       },
       {
         en: 'Guardian handover arrangements agreed with the provider',
@@ -251,13 +251,13 @@ export const SWAT_SERVICES: ServiceItem[] = [
       },
       {
         en: 'Trip updates or notifications where available in the app',
-        ur: 'گھر سے روانگی اور اسکول پہنچنے کے لائیو حاضری الرٹس',
-        ps: 'له کور څخه د تګ او ښوونځي ته د رسیدو ژوندۍ خبرتیاوې',
+        ur: 'ایپ میں دستیاب ہونے پر سفر کی صورتحال یا اطلاعات',
+        ps: 'که په اپ کې موجود وي د سفر حالت یا خبرتیاوې',
       },
       {
         en: 'Emergency contact planning and any safety options available in the app',
-        ur: 'والدین اور سوات رائیڈ سپورٹ کے لیے فوری SOS رابطہ',
-        ps: 'د میندو او پلرونو او سوات رایډ ملاتړ لپاره فوری SOS اړیکه',
+        ur: 'ہنگامی رابطوں کی منصوبہ بندی اور ایپ میں دستیاب حفاظتی اختیارات',
+        ps: 'د بیړنیو اړیکو پلان او په اپ کې د خوندیتوب شته اختیارونه',
       },
     ],
     howItWorks: [
@@ -283,8 +283,8 @@ export const SWAT_SERVICES: ServiceItem[] = [
     secondaryCtaLink: '/parents',
     safetyNote: {
       en: 'Confirm the provider’s screening process, driver details, and agreed handover arrangements before enrolling.',
-      ur: 'اسٹوڈنٹ ڈرائیورز کی اضافی تصدیق کی جاتی ہے جس میں مقامی رہائشی تصدیق اور راستے کی پابندی شامل ہے۔',
-      ps: 'د زده کونکو چلوونکو اضافي تصدیق کیږي، پشمول د سیمې د اوسیدونکو تایید او د لارې تعقیب.',
+      ur: 'داخلے سے پہلے فراہم کنندہ کی جانچ، ڈرائیور کی تفصیلات اور طے شدہ ہینڈ اوور انتظامات معلوم کریں۔',
+      ps: 'د نوم لیکنې مخکې د وړاندې کوونکي د ارزونې، د چلوونکي معلومات او د سپارلو ترتیبات تایید کړئ.',
     },
   },
   {
@@ -297,26 +297,26 @@ export const SWAT_SERVICES: ServiceItem[] = [
     },
     shortDescription: {
       en: 'Explore accommodation information in Mingora, Malam Jabba, Bahrain, and Kalam. Listings and booking availability must be confirmed.',
-      ur: 'مینگورہ، مالم جبہ، بحرین اور کالام میں تصدیق شدہ ہوٹلز، گیسٹ ہاؤسز اور ریزورٹس کی تلاش اور بکنگ۔',
-      ps: 'په مینګوره، مالم جبه، بحرین او کالام کې د تایید شویو هوټلونو، میلمستونونو او ریزورټونو موندنه او بکینګ.',
+      ur: 'مینگورہ، مالم جبہ، بحرین اور کالام میں رہائش کے اختیارات دیکھیں۔ فہرست اور بکنگ کی دستیابی کی تصدیق ضروری ہے۔',
+      ps: 'په مینګوره، مالم جبه، بحرین او کالام کې د استوګنې اختیارونه وګورئ. د لېست او بکینګ شتون باید تایید شي.',
     },
     fullDescription: {
       en: 'SWAT RIDE Hotels is designed to present accommodation information as partner details become available. Review property, room, price, and cancellation conditions before confirming a reservation.',
-      ur: 'سوات رائیڈ ہوٹلز سیاحوں کو وادی سوات کے تصدیق شدہ ہوٹلوں سے جوڑتا ہے۔ مقام، سہولیات، کمروں کی اقسام اور شفاف قیمتوں کے ساتھ بہترین رہائش منتخب کریں۔',
-      ps: 'سوات رایډ هوټلونه سیلانیان د سوات درې له تایید شویو هوټلونو سره نښلوي. د ځای، اسانتیاو او شفافو نرخونو سره غوره پاتې کیدو ځای وټاکئ.',
+      ur: 'سوات رائیڈ ہوٹلز کا مقصد شراکت داروں کی معلومات دستیاب ہونے پر رہائش کے اختیارات دکھانا ہے۔ بکنگ سے پہلے پراپرٹی، کمرے، قیمت اور منسوخی کی شرائط دیکھیں۔',
+      ps: 'د سوات رایډ هوټلونه موخه دا ده چې د شریکانو معلومات د شتون پر مهال ښکاره کړي. د بکینګ مخکې د ملکیت، خونې، بیې او لغوه کولو شرطونه وګورئ.',
     },
     iconName: 'Hotel',
     badge: {
       en: 'Explore Stays',
-      ur: 'تصدیق شدہ ہوٹلز',
-      ps: 'تایید شوي هوټلونه',
+      ur: 'رہائش کے اختیارات',
+      ps: 'د استوګنې اختیارونه',
     },
     themeColor: '#047857', // Forest
     features: [
       {
         en: 'Property details and availability when confirmed',
-        ur: 'مینگورہ، کالام اور مالم جبہ میں تصدیق شدہ ہوٹل پارٹنرز',
-        ps: 'په مینګوره، کالام او مالم جبه کې تایید شوي هوټل ملګري',
+        ur: 'مینگورہ، کالام اور مالم جبہ میں دستیاب پراپرٹی کی تفصیلات',
+        ps: 'په مینګوره، کالام او مالم جبه کې د شته ملکیتونو معلومات',
       },
       {
         en: 'Transparent pricing with room amenities & photo galleries',
@@ -394,13 +394,13 @@ export const SWAT_SERVICES: ServiceItem[] = [
       },
       {
         en: 'Ask about local guide availability and language options',
-        ur: 'انگریزی، اردو اور پشتو بولنے والے تصدیق شدہ مقامی گائیڈز',
-        ps: 'انګلیسي، اردو او پښتو ویونکي تایید شوي محلي لارښودان',
+        ur: 'مقامی گائیڈ کی دستیابی اور زبان کے اختیارات معلوم کریں',
+        ps: 'د ځايي لارښود شتون او د ژبې اختیارونه وپوښتئ',
       },
       {
         en: 'Review the quoted price and local emergency arrangements before travel',
-        ur: 'شفاف نرخ اور پہاڑی راستوں پر ہنگامی امداد کا نظام',
-        ps: 'شفاف نرخونه او په غره ییزو لارو کې د بېړنۍ مرستې سیسټم',
+        ur: 'سفر سے پہلے قیمت اور مقامی ہنگامی انتظامات کی تصدیق کریں',
+        ps: 'د سفر مخکې بیه او سیمه ییزې بیړنۍ چارې تایید کړئ',
       },
     ],
     howItWorks: [
