@@ -58,6 +58,7 @@ export const ServiceCard3D: React.FC<ServiceCard3DProps> = ({
   // Map service slug to vehicle/service image
   const SERVICE_IMAGES: Record<string, string> = {
     ride: '/images/swat-ride-vehicle.jpg',
+    'city-to-city': '/images/swat-ride-vehicle.jpg',
     food: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80',
     cargo: '/images/swat-cargo-truck.jpg',
     'student-ride': '/images/swat-student-van.jpg',

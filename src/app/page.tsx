@@ -72,7 +72,7 @@ export default function HomePage() {
               </h1>
 
               <p className="text-base sm:text-lg text-mountain-300 leading-relaxed max-w-xl mx-auto lg:mx-0">
-                SWAT RIDE connects passengers, families, and businesses across Mingora, Saidu Sharif, Bahrain, Kalam, and Malam Jabba. Experience reliable normal rides, hot food delivery, cargo logistics, monthly school transport, hotels, and rugged 4x4 mountain tours in one single app.
+                SWAT RIDE connects passengers, families, and businesses across Mingora, Saidu Sharif, Bahrain, Kalam, and Malam Jabba. Plan City-to-City journeys, book daily rides, order food, send cargo, arrange student transport, and explore hotel and tour options in one app.
               </p>
 
               {/* Primary & Secondary Hero CTAs */}
