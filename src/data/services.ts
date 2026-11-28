@@ -10,12 +10,12 @@ export const SWAT_SERVICES: ServiceItem[] = [
       ps: 'عادي سفر',
     },
     shortDescription: {
-      en: 'Reliable, comfortable daily city rides across Mingora, Saidu Sharif, and all Swat valleys with upfront fare estimates.',
+      en: 'Explore local ride options in Mingora, Saidu Sharif, and selected Swat routes; check current availability and fare estimates in the app.',
       ur: 'مینگورہ، سیدو شریف اور سوات کی تمام وادیوں میں پیشگی کرایہ کے اندازے کے ساتھ روزانہ کا آرام دہ اور محفوظ سفر۔',
       ps: 'په مینګوره، سیدو شریف او د سوات په ټولو درو کې د کرایې له مخکې اندازې سره د باور وړ او آرام ورځنی سفر.',
     },
     fullDescription: {
-      en: 'SWAT RIDE Normal Ride connects passengers in Swat with verified local drivers. Experience transparent upfront fare estimates, real-time GPS tracking, cash and digital payment flexibility, and 24/7 SOS safety monitoring.',
+      en: 'SWAT RIDE Normal Ride is designed to help passengers request local journeys. Review fare estimates, available driver and vehicle details, payment options, and any trip or safety tools shown in your app before confirming.',
       ur: 'سوات رائیڈ نارمل رائیڈ سوات کے مسافروں کو تصدیق شدہ مقامی ڈرائیوروں سے جوڑتی ہے۔ شفاف پیشگی کرایہ، ریئل ٹائم GPS ٹریکنگ، کیش اور ڈیجیٹل ادائیگیوں کی سہولت، اور 24/7 ہنگامی SOS کیمرانی کا تجربہ کریں۔',
       ps: 'سوات رایډ عادي سفر د سوات مسافر د سیمه ایزو تایید شویو چلوونکو سره نښلوي. شفاف کرایه، ریښتیني وخت GPS تعقیب، او د 24/7 SOS خوندیتوب څارنې تجربه وکړئ.',
     },
@@ -33,17 +33,17 @@ export const SWAT_SERVICES: ServiceItem[] = [
         ps: 'د بکینګ څخه مخکې د کرایې اټکل',
       },
       {
-        en: 'Verified local Swat drivers with background checks',
+        en: 'Driver and vehicle details shown before confirmation, where available',
         ur: 'سوات کے تصدیق شدہ اور بااعتماد مقامی ڈرائیورز',
         ps: 'د سوات تصدیق شوي او باوري چلوونکي',
       },
       {
-        en: 'Real-time GPS ride tracking & trip sharing',
+        en: 'Trip status and sharing tools where available in the app',
         ur: 'لائیو GPS ٹریکنگ اور سفر شیئر کرنے کی سہولت',
         ps: 'د ژوندۍ GPS تعقیب او د سفر شریکولو اسانتیا',
       },
       {
-        en: 'Dedicated SOS Emergency assistance button',
+        en: 'In-app safety options where available',
         ur: 'ہنگامی امداد کے لیے مخصوص SOS بٹن',
         ps: 'د بېړنۍ مرستې لپاره ځانګړی SOS تڼۍ',
       },
@@ -52,12 +52,12 @@ export const SWAT_SERVICES: ServiceItem[] = [
       {
         stepNumber: 1,
         title: { en: 'Set Pickup & Destination', ur: 'پک اپ اور منزل منتخب کریں', ps: 'د پورته کولو او د منزل ځای وټاکئ' },
-        description: { en: 'Enter your Swat location to view instant upfront fare estimates.', ur: 'اپنا مقام درج کریں اور فوری کرایہ کا اندازہ دیکھیں۔', ps: 'خپل ځای دننه کړئ او د کرایې اټکل وګورئ.' },
+        description: { en: 'Enter your pickup and destination to view a fare estimate when the app makes one available.', ur: 'اپنا مقام درج کریں اور فوری کرایہ کا اندازہ دیکھیں۔', ps: 'خپل ځای دننه کړئ او د کرایې اټکل وګورئ.' },
       },
       {
         stepNumber: 2,
-        title: { en: 'Match with a Verified Driver', ur: 'تصدیق شدہ ڈرائیور سے رابطہ', ps: 'له تایید شوي چلوونکي سره نښلول' },
-        description: { en: 'We connect you with the nearest approved vehicle in seconds.', ur: 'ہم آپ کو سیکنڈوں میں قریبی تصدیق شدہ گاڑی سے جوڑتے ہیں۔', ps: 'موږ تاسو په ثانیو کې له نږدې موټر سره نښلوو.' },
+        title: { en: 'Check Driver & Vehicle Availability', ur: 'تصدیق شدہ ڈرائیور سے رابطہ', ps: 'له تایید شوي چلوونکي سره نښلول' },
+        description: { en: 'Review the available driver and vehicle details in the app before confirming your request.', ur: 'ہم آپ کو سیکنڈوں میں قریبی تصدیق شدہ گاڑی سے جوڑتے ہیں۔', ps: 'موږ تاسو په ثانیو کې له نږدې موټر سره نښلوو.' },
       },
       {
         stepNumber: 3,
@@ -70,7 +70,7 @@ export const SWAT_SERVICES: ServiceItem[] = [
     secondaryCtaText: { en: 'Become a Driver', ur: 'ڈرائیور بنیں', ps: 'چلوونکی شئ' },
     secondaryCtaLink: '/driver',
     safetyNote: {
-      en: 'All rides include verified SOS capabilities and optional trip sharing with trusted contacts.',
+      en: 'Trip-sharing and safety tools depend on app version, device permissions, network connectivity, and availability.',
       ur: 'تمام سفروں میں ہنگامی SOS سہولت اور قابل اعتماد رابطوں کے ساتھ سفر شیئر کرنے کا نظام شامل ہے۔',
       ps: 'په ټولو سفرونو کې د بېړنۍ SOS مرستې او د سفر شریکولو اسانتیا شامله ده.',
     },
