@@ -1,7 +1,22 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, MapPin, Route, Wallet, CarFront, ShieldCheck, Clock3 } from 'lucide-react';
 import { Breadcrumbs } from '@/components/layout/Breadcrumbs';
 import { SectionHeader } from '@/components/ui/SectionHeader';
+
+export const metadata: Metadata = {
+  title: 'City-to-City Rides in Swat',
+  description: 'Plan point-to-point journeys across Swat with SWAT RIDE. Review your route and fare in the app before requesting an available vehicle.',
+  alternates: { canonical: '/city-to-city' },
+  openGraph: {
+    title: 'City-to-City Rides in Swat | SWAT RIDE',
+    description: 'Plan a direct journey across Swat and review route and fare details in the SWAT RIDE app.',
+    url: '/city-to-city',
+    siteName: 'SWAT RIDE',
+    locale: 'en_PK',
+    type: 'website',
+  },
+};
 
 const steps = [
   { icon: MapPin, number: '01', title: 'Choose pickup and destination', detail: 'Enter the places you want to travel between in the SWAT RIDE app.' },
