@@ -61,7 +61,7 @@ export default function HomePage() {
             <div className="lg:col-span-6 space-y-6 text-center lg:text-left z-10">
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-swat-950/80 border border-swat-500/40 text-xs font-semibold text-swat-300 shadow-glass-sm">
                 <ShieldCheck className="w-4 h-4 text-swat-400" />
-                <span>Verified Local Swat Ecosystem • Transparent Upfront Fares</span>
+                <span>Local mobility and everyday services across Swat</span>
               </div>
 
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-white tracking-tight leading-[1.1]">
@@ -102,11 +102,11 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-swat-400" />
-                  <span>Verified KPK Drivers</span>
+                  <span>Driver availability shown in app</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-swat-400" />
-                  <span>24/7 Emergency SOS</span>
+                  <span>In-app trip support and safety tools</span>
                 </div>
               </div>
             </div>
