@@ -3,6 +3,7 @@ import React from 'react';
 import { Inter } from 'next/font/google';
 import './globals.css';
 import { Header } from '@/components/layout/Header';
+import { HomeServiceCardsAndPageNav } from '@/components/layout/HomeServiceCardsAndPageNav';
 import { Footer } from '@/components/layout/Footer';
 import { SchemaOrg, GLOBAL_ORGANIZATION_SCHEMA, SOFTWARE_APP_SCHEMA } from '@/components/common/SchemaOrg';
 
@@ -67,6 +68,7 @@ export default function RootLayout({
         <SchemaOrg type="Organization" data={GLOBAL_ORGANIZATION_SCHEMA} />
         <SchemaOrg type="SoftwareApplication" data={SOFTWARE_APP_SCHEMA} />
         <Header />
+        <HomeServiceCardsAndPageNav />
         <main className="flex-1">{children}</main>
         <Footer />
       </body>
